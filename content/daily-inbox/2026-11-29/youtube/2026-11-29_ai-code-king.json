@@ -1,0 +1,23 @@
+{
+  "source_type": "youtube",
+  "source_name": "AI Code King",
+  "source_slug": "ai-code-king",
+  "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0m81bQuthaQZmFbXEY9QSw",
+  "tags": [
+    "ai-coding",
+    "tutorials"
+  ],
+  "fetched_at": "2026-11-29T04:00:15.035269+00:00",
+  "items": [
+    {
+      "title": "This is the best way to Reverse Engineer any Web App w/ Deepseek V4.1 Flash!",
+      "url": "https://www.youtube.com/watch?v=4lEpphMrmz8",
+      "published": "2026-11-28T08:15:31+00:00",
+      "summary": "Join this channel to get access to perks:\nhttps://www.youtube.com/channel/@aicodeking/join\n\nIn this video, I'll recap LeanREA, DeepSeek V4.1 Flash and the DeepSeek Harness, dsh, inside PandaCode, and show why reading code leaves claims marked as inferred instead of seen. Then I'll introduce Vercel Labs' agent-browser, a native Rust CLI that drives web pages and connects to Electron apps through a remote debugging port. After that I'll set everything up step by step in PandaCode 0.3.129, install dsh and agent-browser, add both skills through the new Skills manager with its built-in safety check, and set thinking effort to max (dsh requires Node 24.9+). Next I'll walk through an Electron notes app demo, verify that stripped fields really stay out of the sync request, catch a telemetry call built at runtime, and explain the pricing behind the few-cents argument. Finally, I'll cover the debugging port, private code and model limitations, then tell you why I think this is the best version o",
+      "author": "AICodeKing",
+      "transcript": null,
+      "transcript_lang": null,
+      "transcript_attempts": 1
+    }
+  ]
+}

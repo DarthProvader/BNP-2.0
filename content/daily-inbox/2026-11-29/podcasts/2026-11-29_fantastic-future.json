@@ -1,0 +1,21 @@
+{
+  "source_type": "podcasts",
+  "source_name": "Fantastic Future",
+  "source_slug": "fantastic-future",
+  "feed_url": "https://feeds.simplecast.com/6Jw_LIsB",
+  "tags": [
+    "ai",
+    "czech",
+    "podcast"
+  ],
+  "fetched_at": "2026-11-29T04:00:22.206514+00:00",
+  "items": [
+    {
+      "title": "167 let stará matematická záhada vyřešena 🤯 Jensen je zpět a GTA 6 vydělává miliardy",
+      "url": "https://podcasters.spotify.com/pod/show/fantasticfuture/episodes/167-let-star-matematick-zhada-vyeena--Jensen-je-zpt-a-GTA-6-vydlv-miliardy-e3t61tq",
+      "published": "2026-11-28T17:00:00+00:00",
+      "summary": "Je to tady, náš 50. díl! 🔥 A do Fantastic Future Summitu zbývají necelé tři týdny. Nově se k nám přidává Tomáš Čupr, zakladatel Rohlíku, který se s Duvo.ai pustil do světa AI agentů, a Megi Mejdrechová, zakladatelka a CTO RoboTwin, kde vyvíjí autonomní no-code robotiku pro průmyslovou výrobu.V minulém díle jsme řešili odchod Jensena Huanga z Nvidie a tipovali, za jak dlouho bude zpátky. Stačilo jedenáct dní. Akcie Nvidie po oznámení jeho návratu vyletěly o více než 30 %.Matematik Levent Alpöge mezitím s pomocí Claude našel důkaz 167 let staré Riemannovy hypotézy, který už prošel formálním ověřením. Máme ale důkaz, kterému zatím sami plně nerozumíme. Co to znamená pro budoucnost matematiky? A co kdyby se AI podařilo vyřešit i P vs. NP?K tomu GTA 6, které za první den utržilo 3,79 miliardy dolarů, nové Tesla FSD v15 s vizualizací jako z videohry, rekordní IPO Anthropicu, vlastní desktopové aplikace vytvořené v Claude a Tidal, který se chystá odstranit miliony AI generovaných skladeb.00:0",
+      "author": "Petr Mara, Jaroslav Beck, Lubo Smid"
+    }
+  ]
+}
