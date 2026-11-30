@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-30",
+  "files": [
+    "youtube/2026-11-30_ai-code-king.json",
+    "youtube/2026-11-30_fantastic-future-yt.json",
+    "blogs/2026-11-30_techcrunch-ai.json",
+    "blogs/2026-11-30_the-verge-ai.json"
+  ],
+  "status": "ready_for_article",
+  "pipeline": {
+    "article_model": "grok-4.5-fast",
+    "comments": [
+      {
+        "step": "opus",
+        "model": "grok-4.5-fast",
+        "label": "Claude Opus"
+      },
+      {
+        "step": "gpt",
+        "model": "grok-4.5-fast",
+        "label": "ChatGPT"
+      },
+      {
+        "step": "grok",
+        "model": "grok-4.5-fast",
+        "label": "Grok 4.5"
+      }
+    ]
+  }
+}

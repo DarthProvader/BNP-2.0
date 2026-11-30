@@ -1,0 +1,23 @@
+{
+  "source_type": "youtube",
+  "source_name": "AI Code King",
+  "source_slug": "ai-code-king",
+  "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0m81bQuthaQZmFbXEY9QSw",
+  "tags": [
+    "ai-coding",
+    "tutorials"
+  ],
+  "fetched_at": "2026-11-30T04:00:15.602248+00:00",
+  "items": [
+    {
+      "title": "All you need is $0",
+      "url": "https://www.youtube.com/watch?v=6XJPkBNV15Q",
+      "published": "2026-11-29T08:27:07+00:00",
+      "summary": "Some cool videos are live on Members-only & i post there regularly:\nhttps://www.youtube.com/channel/@aicodeking/join\n\nIn this video, I'll show you how I use OpenCode's free models in PandaCode on macOS, starting with how I pick a model and narrow the list in the Composer. I'll walk through the skills I use to plan a change, set a design direction, verify it in a real browser, and demo the finished result. Then I'll put the workflow together on a task-list filter that remembers its selection after a reload. I'll close with what I check about rate limits, data retention, and training before using a free model on a project.\n\n--\nKey Takeaways:\n\n🔍 I start with DeepSeek V4.1 Flash Free for text and image input and consider Flint 40B Free for text-only backend work.\n💻 I select OpenCode in PandaCode and save the models I want to see in the Composer.\n🎯 I use ds-plan-loop to give each implementation step an observable check.\n🎨 I use Hallmark to set a design direction and run Sloplint to check th",
+      "author": "AICodeKing",
+      "transcript": null,
+      "transcript_lang": null,
+      "transcript_attempts": 1
+    }
+  ]
+}
