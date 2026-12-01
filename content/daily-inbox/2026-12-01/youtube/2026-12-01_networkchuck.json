@@ -1,0 +1,24 @@
+{
+  "source_type": "youtube",
+  "source_name": "NetworkChuck",
+  "source_slug": "networkchuck",
+  "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9x0AN7BWHpCDHSm9NiJFJQ",
+  "tags": [
+    "networking",
+    "ai",
+    "tutorials"
+  ],
+  "fetched_at": "2026-12-01T04:00:12.439028+00:00",
+  "items": [
+    {
+      "title": "Skylight Calendar? I Built My Own (and It's Better)",
+      "url": "https://www.youtube.com/watch?v=qiE3QlP8YDc",
+      "published": "2026-12-01T01:33:16+00:00",
+      "summary": "Try ego lite for free: https://ntck.co/egolite\n\nTake your personal data back with Incogni! Use code CHUCKDEAL at the link below and get 60% off an annual plan: https://incogni.com/chuckdeal\n\nMy wife asked me for a Skylight calendar and I said no, because I knew I could build a better family command center myself: a Raspberry Pi 5 and a 27 inch touchscreen on our kitchen wall, running the family portal my AI built for us, with Pat (my Hermes voice assistant) living inside it and a real Marauder's Map that runs our house through Home Assistant. In this video you'll learn how I got a Waveshare touchscreen working on a Raspberry Pi, how I turned the Pi into the ears and mouth for a Hermes agent running on my Proxmox server, how the Marauder's Map shows footprints from motion sensors and turns lights on and off, and how we took on every Skylight feature with shared Google calendars, Immich photos, timers, a family drawing board and more, right up to my wife's final verdict.\n\nJoin the Networ",
+      "author": "NetworkChuck",
+      "transcript": null,
+      "transcript_lang": null,
+      "transcript_attempts": 1
+    }
+  ]
+}

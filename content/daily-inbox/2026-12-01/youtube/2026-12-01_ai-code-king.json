@@ -1,0 +1,23 @@
+{
+  "source_type": "youtube",
+  "source_name": "AI Code King",
+  "source_slug": "ai-code-king",
+  "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0m81bQuthaQZmFbXEY9QSw",
+  "tags": [
+    "ai-coding",
+    "tutorials"
+  ],
+  "fetched_at": "2026-12-01T04:00:15.685341+00:00",
+  "items": [
+    {
+      "title": "Everyone is now using DELUSIONAL PROMPTING",
+      "url": "https://www.youtube.com/watch?v=sTsynjSlqUY",
+      "published": "2026-11-30T10:00:44+00:00",
+      "summary": "Join this channel to get access to perks:\nhttps://www.youtube.com/channel/@aicodeking/join\n\nPandaCode: https://github.com/aicodeking/pandacode\n\nIn this video, I'll break down Lauren Tan's viral post saying your prompts should feel a little delusional, along with Addy Osmani's quote that the 10 to 100x more ambitious version of your goals may be more achievable with today's models than you think. I'll explain why a bigger goal changes what the agent goes looking for, what the replies said about verification, and why ambitious goals need a referee. Then I'll show three real runs from my own work in PandaCode: diff speed with a council of three models, a memory pass that did not ship, and the agent harness run where my 13.7x T3 Code benchmark got called out and a fair, published rerun showed 2.8x. Finally, I'll give you the exact prompt I use, explain why each line is there, show the Council option in PandaCode's prompt bar, and cover when you shouldn't do this.\n\nThe prompt I use:\n\nMake t",
+      "author": "AICodeKing",
+      "transcript": null,
+      "transcript_lang": null,
+      "transcript_attempts": 1
+    }
+  ]
+}

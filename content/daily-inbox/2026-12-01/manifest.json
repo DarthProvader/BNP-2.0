@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-01",
+  "files": [
+    "youtube/2026-12-01_ai-advantage.json",
+    "youtube/2026-12-01_ai-code-king.json",
+    "youtube/2026-12-01_fantastic-future-yt.json",
+    "youtube/2026-12-01_fireship.json",
+    "youtube/2026-12-01_matt-wolfe.json",
+    "youtube/2026-12-01_networkchuck.json",
+    "blogs/2026-12-01_ars-technica-ai.json",
+    "blogs/2026-12-01_google-ai-blog.json",
+    "blogs/2026-12-01_mit-tech-review.json",
+    "blogs/2026-12-01_openai-blog.json",
+    "blogs/2026-12-01_techcrunch-ai.json",
+    "blogs/2026-12-01_the-verge-ai.json",
+    "blogs/2026-12-01_wired-ai.json",
+    "podcasts/2026-12-01_latent-space.json"
+  ],
+  "status": "ready_for_article",
+  "pipeline": {
+    "article_model": "grok-4.5-fast",
+    "comments": [
+      {
+        "step": "opus",
+        "model": "grok-4.5-fast",
+        "label": "Claude Opus"
+      },
+      {
+        "step": "gpt",
+        "model": "grok-4.5-fast",
+        "label": "ChatGPT"
+      },
+      {
+        "step": "grok",
+        "model": "grok-4.5-fast",
+        "label": "Grok 4.5"
+      }
+    ]
+  }
+}
