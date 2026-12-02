@@ -1,0 +1,20 @@
+{
+  "source_type": "podcasts",
+  "source_name": "Latent Space",
+  "source_slug": "latent-space",
+  "feed_url": "https://api.substack.com/feed/podcast/1084089.rss",
+  "tags": [
+    "ai-engineering",
+    "deep-dive"
+  ],
+  "fetched_at": "2026-12-02T04:00:21.144735+00:00",
+  "items": [
+    {
+      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero",
+      "published": "2026-12-01T19:18:12+00:00",
+      "summary": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an...",
+      "author": "Latent.Space"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "source_type": "youtube",
+  "source_name": "AI Code King",
+  "source_slug": "ai-code-king",
+  "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0m81bQuthaQZmFbXEY9QSw",
+  "tags": [
+    "ai-coding",
+    "tutorials"
+  ],
+  "fetched_at": "2026-12-02T04:00:15.582605+00:00",
+  "items": [
+    {
+      "title": "This Skill made my AI Limits 3X Longer!!",
+      "url": "https://www.youtube.com/watch?v=2fAIteEUQTU",
+      "published": "2026-12-01T09:52:05+00:00",
+      "summary": "Join this channel to get access to perks:\nhttps://www.youtube.com/channel/@aicodeking/join\n\nIn this video, I'll take a look at Caveman 5, and explain why the project moved from making your coding agent say less to making it read less, after JetBrains measured only 8.5% fewer output tokens on 86 real coding tasks. I'll go through the six rocks and the one-command install, the new caveman voice built on ASD-STE100, and trim-2, the tiny 3.6 MB local model that turns 10,061 tokens of kubectl logs into nine lines and 216 tokens. Then I'll break down the 32-task benchmark on Sonnet 5.5, where sessions got 42.9% cheaper with 57.2% fewer cache writes, along with Auto at 0.46x the cost of Opus 5.5 and the new Blocks feature. I'll also cover Browse, compress, learn, warm cache and the 5.1 update, plus what the telemetry and Auto send by default, and finally give you my verdict on whether it's worth installing.\n\n--\nKey Takeaways:\n\n🔀 Caveman 5 moves from making your agent say less to making it rea",
+      "author": "AICodeKing",
+      "transcript": null,
+      "transcript_lang": null,
+      "transcript_attempts": 1
+    }
+  ]
+}

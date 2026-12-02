@@ -1,0 +1,20 @@
+{
+  "source_type": "podcasts",
+  "source_name": "Lex Fridman Podcast",
+  "source_slug": "lex-fridman",
+  "feed_url": "https://lexfridman.com/feed/podcast/",
+  "tags": [
+    "interview",
+    "ai-research"
+  ],
+  "fetched_at": "2026-12-02T04:00:18.781925+00:00",
+  "items": [
+    {
+      "title": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
+      "url": "https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&utm_medium=rss&utm_campaign=daniel-kokotajlo",
+      "published": "2026-12-01T21:43:29+00:00",
+      "summary": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep506-sc\nSee below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.\nTranscript:\nhttps://lexfridman.com/daniel-kokotajlo-transcript\nCONTACT LEX:\nFeedback – give feedback to Lex: https://lexfridman.com/survey\nAMA – submit questions, videos or call-in: https://lexfridman.com/ama\nHiring – join our team: https://lexfridman.com/hiring\nOther – other ways to get in touch: https://lexfridman.com/contact\nEPISODE LINKS:\nDaniel’s X: https://x.com/dkokotajlo\nAI 2027: https://ai-2027.com\nAI 2040: https://ai-2040.com\nAI Futures Project: https://aifutures.org\nAI Futures Project Blog: https://blog.aifutures.org\nAI Futures Model: https://aifuturesmodel.com\nSPONSORS:\nTo support th",
+      "author": ""
+    }
+  ]
+}

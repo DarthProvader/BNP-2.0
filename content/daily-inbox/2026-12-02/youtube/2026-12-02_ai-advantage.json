@@ -1,0 +1,53 @@
+{
+  "source_type": "youtube",
+  "source_name": "AI Advantage",
+  "source_slug": "ai-advantage",
+  "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHhYXsLBEVVnbvsq57n1MTQ",
+  "tags": [
+    "ai-tools",
+    "productivity"
+  ],
+  "fetched_at": "2026-12-02T04:00:10.784954+00:00",
+  "items": [
+    {
+      "title": "20 Insane Ways to Use AI in 2027",
+      "url": "https://www.youtube.com/watch?v=klSvOYZtEM0",
+      "published": "2026-12-01T15:06:42+00:00",
+      "summary": "Join me at AI Advantage LIVE on December 12 — it's FREE!\nhttps://live.aiadvantage.com/register-now?source=aiayt&amp;a=101612\n\nJoin The AI Advantage Club\nhttps://joinaiaclub.com/igor\n\nPeople are doing some absolutely insane things with AI. From building their own apps and running businesses to trading real money, creating video games, and even appointing an AI minister.\n\nIn this video, I'll show you some of the most surprising real-world AI use cases I've found. Some are brilliant, some are ridiculous, and some might change how you think about AI in 2027.\n\nProjects & Resources:\n\nHackerTube:\nhttps://hackertube.org/\n\nTurnfeed — AI-Built Social Network:\nhttps://github.com/openai/codex/discussions/59032\n\nAI Sports Coach:\nhttps://github.com/openai/codex/discussions/56429\n\nAI Android App Tester:\nhttps://github.com/openai/codex/discussions/59170\n\nClaude Running an Office Shop:\nhttps://www.anthropic.com/research/project-vend-2\n\nAI-Built Bakery App:\nhttps://dev.to/earlgreyhot1701d/an-app-built-f",
+      "author": "The AI Advantage",
+      "transcript": null,
+      "transcript_lang": null,
+      "transcript_attempts": 1
+    },
+    {
+      "title": "From Claude to Desktop App in One Click",
+      "url": "https://www.youtube.com/shorts/LgGDKOJ38NU",
+      "published": "2026-12-01T11:53:26+00:00",
+      "summary": "Want to save time, get more leverage, and stop figuring this AI stuff out from scratch? I put the clearest map and support inside the AI Advantage Club: https://joinaiaclub.com/igor\n\nLet's Connect:\n📸 Instagram: https://www.instagram.com/igorpogany/",
+      "author": "The AI Advantage",
+      "transcript": null,
+      "transcript_lang": null,
+      "transcript_attempts": 1
+    },
+    {
+      "title": "Build Your Own Apps with AI",
+      "url": "https://www.youtube.com/shorts/Hy7Dy5mfhnc",
+      "published": "2026-12-01T11:50:24+00:00",
+      "summary": "Want to save time, get more leverage, and stop figuring this AI stuff out from scratch? I put the clearest map and support inside the AI Advantage Club: https://joinaiaclub.com/igor\n\nLet's Connect:\n📸 Instagram: https://www.instagram.com/igorpogany/",
+      "author": "The AI Advantage",
+      "transcript": null,
+      "transcript_lang": null,
+      "transcript_attempts": 1
+    },
+    {
+      "title": "Claude Is Changing Video Production",
+      "url": "https://www.youtube.com/shorts/kXy4VO64IgU",
+      "published": "2026-12-01T11:46:43+00:00",
+      "summary": "Want to save time, get more leverage, and stop figuring this AI stuff out from scratch? I put the clearest map and support inside the AI Advantage Club: https://joinaiaclub.com/igor\n\nLet's Connect:\n📸 Instagram: https://www.instagram.com/igorpogany/",
+      "author": "The AI Advantage",
+      "transcript": null,
+      "transcript_lang": null,
+      "transcript_attempts": 1
+    }
+  ]
+}

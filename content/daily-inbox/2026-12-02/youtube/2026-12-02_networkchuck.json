@@ -1,0 +1,34 @@
+{
+  "source_type": "youtube",
+  "source_name": "NetworkChuck",
+  "source_slug": "networkchuck",
+  "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9x0AN7BWHpCDHSm9NiJFJQ",
+  "tags": [
+    "networking",
+    "ai",
+    "tutorials"
+  ],
+  "fetched_at": "2026-12-02T04:00:12.379852+00:00",
+  "items": [
+    {
+      "title": "Kick a Hacker Off Your Network (Cisco ACL in 30 Seconds)",
+      "url": "https://www.youtube.com/shorts/t_d8upMZmWE",
+      "published": "2026-12-01T22:37:34+00:00",
+      "summary": "There's a hacker on the network, so we kicked him off with two lines of a Cisco access list. \n\nBuilt in Boson NetSim.\n\nNetSim is 25% off in Boson's Cert Before Christmas sale through Dec 11:\n\nhttps://ntck.co/bosonhacker\n\n#ad Thanks to Boson for sponsoring!",
+      "author": "NetworkChuck",
+      "transcript": null,
+      "transcript_lang": null,
+      "transcript_attempts": 1
+    },
+    {
+      "title": "Someone Broke In Overnight. Let’s Find Out Who — DAY 1 TryHackMe 2026",
+      "url": "https://www.youtube.com/watch?v=QabsECDD8ZM",
+      "published": "2026-12-01T14:50:02+00:00",
+      "summary": "Advent of Cyber 2026 is live! Join free here 👉 https://tryhackme.com/aocday1\nUse code DAY1 for 30% off TryHackMe annual premium.\n\nSomeone logged into McSkidy's computer overnight, and we have to find out who. This is Day 1 of TryHackMe's Advent of Cyber 2026, their biggest event of the year, and I got to open it. The whole town of Wareville fell for a phishing email promising a fully paid December off, so McSkidy is home alone with a workstation that had visitors in the night. We dug through the user accounts, the Administrators group and the Event Viewer, checked everyone's alibis, and caught the impostor. (Steve the snowman had the flag the whole time.) In this video you'll learn what an operating system actually does, how user accounts and groups decide who gets admin power, why activity on the built-in Administrator and Guest accounts should make you nervous, and how to use Event ID 4720 and 4624 to see who was created and who logged in. Whether you have never touched cybersecurity",
+      "author": "NetworkChuck",
+      "transcript": null,
+      "transcript_lang": null,
+      "transcript_attempts": 1
+    }
+  ]
+}
