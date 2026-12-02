@@ -71,9 +71,16 @@ class _CallbackHandler(http.server.BaseHTTPRequestHandler):
         pass
 
 
+class _ReusableTCPServer(socketserver.TCPServer):
+    """Port 8765 zůstává v TIME_WAIT po předchozím běhu — bez SO_REUSEADDR by
+    restart autorizace spadl na 'Address already in use'."""
+
+    allow_reuse_address = True
+
+
 def _wait_for_callback() -> dict[str, list[str]]:
     _CallbackHandler.query = {}
-    server = socketserver.TCPServer(("localhost", REDIRECT_PORT), _CallbackHandler)
+    server = _ReusableTCPServer(("localhost", REDIRECT_PORT), _CallbackHandler)
     thread = threading.Thread(target=server.serve_forever, daemon=True)
     thread.start()
     while not _CallbackHandler.query:
