@@ -1,0 +1,41 @@
+{
+  "source_type": "blogs",
+  "source_name": "Wired AI",
+  "source_slug": "wired-ai",
+  "feed_url": "https://www.wired.com/feed/tag/ai/latest/rss",
+  "tags": [
+    "news",
+    "culture"
+  ],
+  "fetched_at": "2026-12-03T04:00:33.500236+00:00",
+  "items": [
+    {
+      "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+      "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+      "published": "2026-12-02T23:00:00+00:00",
+      "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
+      "author": "Molly Taft"
+    },
+    {
+      "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+      "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+      "published": "2026-12-02T18:38:13+00:00",
+      "summary": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models",
+      "author": "Will Knight"
+    },
+    {
+      "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+      "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+      "published": "2026-12-02T15:53:30+00:00",
+      "summary": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.",
+      "author": "Joel Khalili"
+    },
+    {
+      "title": "AI Has So Many Problems. Local AI Might Solve Them All",
+      "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+      "published": "2026-12-02T10:00:00+00:00",
+      "summary": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.",
+      "author": "Anthony Lydgate"
+    }
+  ]
+}

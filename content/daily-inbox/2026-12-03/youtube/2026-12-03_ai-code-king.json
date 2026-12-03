@@ -1,0 +1,23 @@
+{
+  "source_type": "youtube",
+  "source_name": "AI Code King",
+  "source_slug": "ai-code-king",
+  "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0m81bQuthaQZmFbXEY9QSw",
+  "tags": [
+    "ai-coding",
+    "tutorials"
+  ],
+  "fetched_at": "2026-12-03T04:00:15.565817+00:00",
+  "items": [
+    {
+      "title": "Anthropic's Claude Code Head just Open-sourced his Agentic Loops!",
+      "url": "https://www.youtube.com/watch?v=0Ft9GM1_Ao8",
+      "published": "2026-12-02T08:15:32+00:00",
+      "summary": "Join this channel to get access to perks:\nhttps://www.youtube.com/channel/@aicodeking/join\n\nIn this video, I'll go through Addy Osmani's X article \"Critical thinking when agents do the work\" from November 3 and apply its habits to one small, very common bug: a search box where the older \"cat\" response comes back after \"cats\". I'll start by writing down my own guess before I ask the agent anything, then decide what done means with a test that uses deferred promises, so the bad response order happens on every run. Next, I'll run three versions of the search box that I wrote for this video (buggy, partial fix and full fix, not from a real agent session) and read the command before the summary, where a test name filter means only one test ran and the partial fix still goes green. After that, I'll get a second opinion from a fresh reviewer that goes for the untested clear path, show the full fix passing both tests, explain it from memory, and close with a recap of all five habits plus the a",
+      "author": "AICodeKing",
+      "transcript": null,
+      "transcript_lang": null,
+      "transcript_attempts": 1
+    }
+  ]
+}

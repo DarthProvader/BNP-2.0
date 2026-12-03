@@ -1,0 +1,24 @@
+{
+  "source_type": "youtube",
+  "source_name": "NetworkChuck",
+  "source_slug": "networkchuck",
+  "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9x0AN7BWHpCDHSm9NiJFJQ",
+  "tags": [
+    "networking",
+    "ai",
+    "tutorials"
+  ],
+  "fetched_at": "2026-12-03T04:00:12.219786+00:00",
+  "items": [
+    {
+      "title": "n8n Just Made an AI Agent (and It's Open Source)",
+      "url": "https://www.youtube.com/shorts/s4Fh_ETx6wE",
+      "published": "2026-12-02T17:30:23+00:00",
+      "summary": "n8n made an AI agent. It's called Nod: open source, it runs on your own hardware, you pick any AI model (local too), and its security defaults are some of the best I've seen. \n\nTry it yourself: https://go.n8n.io/chuck\n\nFull deep dive: https://youtu.be/_rUMZwo_bY0\n\n#ad Thanks to n8n for sponsoring!",
+      "author": "NetworkChuck",
+      "transcript": null,
+      "transcript_lang": null,
+      "transcript_attempts": 1
+    }
+  ]
+}

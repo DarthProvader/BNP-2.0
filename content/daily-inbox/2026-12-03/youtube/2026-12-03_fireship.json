@@ -1,0 +1,23 @@
+{
+  "source_type": "youtube",
+  "source_name": "Fireship",
+  "source_slug": "fireship",
+  "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsBjURrPoezykLs9EqgamOA",
+  "tags": [
+    "dev",
+    "tutorials"
+  ],
+  "fetched_at": "2026-12-03T04:00:13.848161+00:00",
+  "items": [
+    {
+      "title": "Did AI just crack the 49 year old math that secures the internet?",
+      "url": "https://www.youtube.com/watch?v=_uakNjlJ718",
+      "published": "2026-12-02T18:53:19+00:00",
+      "summary": "See how much your codebases and other assets could be worth here: https://datavendor.ai/?utm_source=youtube&amp;utm_medium=paid_video&amp;utm_campaign=fireship_sponsorship&amp;utm_content=video_description\n\nThe internet spent last weekend convinced Anthropic had secretly cracked RSA. Let's dive in.\n\nWant more Fireship?\n\n🗞️ Newsletter: https://bytes.dev\n🧠 Courses: https://fireship.dev",
+      "author": "Fireship",
+      "transcript": null,
+      "transcript_lang": null,
+      "transcript_attempts": 1
+    }
+  ]
+}
