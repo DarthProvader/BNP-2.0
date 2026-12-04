@@ -1,0 +1,90 @@
+{
+  "source_type": "blogs",
+  "source_name": "TechCrunch AI",
+  "source_slug": "techcrunch-ai",
+  "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+  "tags": [
+    "news",
+    "startups"
+  ],
+  "fetched_at": "2026-12-04T04:00:26.986573+00:00",
+  "items": [
+    {
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "published": "2026-12-03T23:35:52+00:00",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "author": "Rebecca Bellan"
+    },
+    {
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "published": "2026-12-03T23:14:12+00:00",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "author": "Tim Fernholz"
+    },
+    {
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "published": "2026-12-03T21:22:38+00:00",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "author": "Jagmeet Singh"
+    },
+    {
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "published": "2026-12-03T18:59:55+00:00",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "author": "Tim Fernholz"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "published": "2026-12-03T18:52:11+00:00",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "author": "Amanda Silberling"
+    },
+    {
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "published": "2026-12-03T16:36:34+00:00",
+      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+      "author": "Amanda Silberling"
+    },
+    {
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "published": "2026-12-03T15:40:08+00:00",
+      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+      "author": "Rebecca Bellan"
+    },
+    {
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "published": "2026-12-03T15:27:49+00:00",
+      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+      "author": "Jagmeet Singh"
+    },
+    {
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+      "published": "2026-12-03T14:48:02+00:00",
+      "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+      "author": "Rebecca Bellan"
+    },
+    {
+      "title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "published": "2026-12-03T14:17:42+00:00",
+      "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+      "author": "Ivan Mehta"
+    },
+    {
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "published": "2026-12-03T13:20:33+00:00",
+      "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+      "author": "Ivan Mehta"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_type": "blogs",
+  "source_name": "Ars Technica AI",
+  "source_slug": "ars-technica-ai",
+  "feed_url": "https://feeds.arstechnica.com/arstechnica/technology-lab",
+  "tags": [
+    "news",
+    "deep-dive"
+  ],
+  "fetched_at": "2026-12-04T04:00:30.365313+00:00",
+  "items": [
+    {
+      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+      "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+      "published": "2026-12-03T18:28:02+00:00",
+      "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
+      "author": "Dan Goodin"
+    }
+  ]
+}

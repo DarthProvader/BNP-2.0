@@ -1,0 +1,34 @@
+{
+  "source_type": "blogs",
+  "source_name": "Google AI Blog",
+  "source_slug": "google-ai-blog",
+  "feed_url": "https://blog.google/technology/ai/rss/",
+  "tags": [
+    "google",
+    "ai-research"
+  ],
+  "fetched_at": "2026-12-04T04:00:25.364916+00:00",
+  "items": [
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "published": "2026-12-03T17:00:00+00:00",
+      "summary": "Mid-conversation instruction and tool changes preview",
+      "author": "Daniel Kyme"
+    },
+    {
+      "title": "The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "published": "2026-12-03T16:00:00+00:00",
+      "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+      "author": "News from Google Team"
+    },
+    {
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "published": "2026-12-03T13:00:00+00:00",
+      "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
+      "author": "Sarah Armstrong"
+    }
+  ]
+}

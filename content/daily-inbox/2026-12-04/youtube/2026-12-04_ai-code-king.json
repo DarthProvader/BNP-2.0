@@ -1,0 +1,23 @@
+{
+  "source_type": "youtube",
+  "source_name": "AI Code King",
+  "source_slug": "ai-code-king",
+  "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0m81bQuthaQZmFbXEY9QSw",
+  "tags": [
+    "ai-coding",
+    "tutorials"
+  ],
+  "fetched_at": "2026-12-04T04:00:15.749081+00:00",
+  "items": [
+    {
+      "title": "Amazon Ergo is THE BEST OPEN MODEL? 1.1T OPEN-WEIGHTS & ALMOST UNCENSORED!",
+      "url": "https://www.youtube.com/watch?v=R1ObuFuCFZs",
+      "published": "2026-12-03T08:37:27+00:00",
+      "summary": "Join this channel to get access to perks:\nhttps://www.youtube.com/channel/@aicodeking/join\nIn this video, I look at Amazon Ergo 1.0, Amazon's first open-weights frontier model, announced at AWS re:Invent. I run it through all six KingBench 4 apps with OpenRouter and OpenCode. I walk through what it built, where it fell short, and how it placed 15th out of 20 with 29.7/60 (49.5%). Then I compare it with Kimi K3.1 Pro, break down the $11.81 run, and give my verdict on Ergo as a coding agent.\n\n--\nKey Takeaways:\n\n🚀 I tested Amazon Ergo 1.0, Amazon's first open-weights frontier model, through OpenRouter and OpenCode.\n💻 The emulator scored 1.8/10 and only ran Game Boy games.\n⚠️ A host escape capped the Docker alternative at 3.0/10.\n🎨 The 3D room designer scored 7.6/10 with working furniture placement and lighting presets.\n⌨️ The keyboard configurator scored 7.0/10 and successfully wrote keymaps and macros to a virtual keyboard.\n🎮 The Pokémon Red recreation scored 7.3/10 and was playable thro",
+      "author": "AICodeKing",
+      "transcript": null,
+      "transcript_lang": null,
+      "transcript_attempts": 1
+    }
+  ]
+}
