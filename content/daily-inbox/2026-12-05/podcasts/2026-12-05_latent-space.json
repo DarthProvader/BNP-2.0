@@ -1,0 +1,27 @@
+{
+  "source_type": "podcasts",
+  "source_name": "Latent Space",
+  "source_slug": "latent-space",
+  "feed_url": "https://api.substack.com/feed/podcast/1084089.rss",
+  "tags": [
+    "ai-engineering",
+    "deep-dive"
+  ],
+  "fetched_at": "2026-12-05T04:00:20.129933+00:00",
+  "items": [
+    {
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly",
+      "published": "2026-12-04T18:38:29+00:00",
+      "summary": "Ode with Anthropic ( https://ode.com/ ) thinks you can build a trillion-dollar services business right now. Anthropic, Blackstone and Hellman & Friedman are among the investors who put $1.5 billion ( https://techcrunch.com/2026/05/04/anthropic-and-open...",
+      "author": "Latent.Space"
+    },
+    {
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
+      "published": "2026-12-04T17:24:42+00:00",
+      "summary": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
+      "author": "Latent.Space"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "source_type": "youtube",
+  "source_name": "NetworkChuck",
+  "source_slug": "networkchuck",
+  "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9x0AN7BWHpCDHSm9NiJFJQ",
+  "tags": [
+    "networking",
+    "ai",
+    "tutorials"
+  ],
+  "fetched_at": "2026-12-05T04:00:12.274418+00:00",
+  "items": [
+    {
+      "title": "3 CCNA Questions Most People Get Wrong",
+      "url": "https://www.youtube.com/shorts/CQKLEqgf9GQ",
+      "published": "2026-12-04T20:15:01+00:00",
+      "summary": "Three CCNA questions, and most people miss at least one. How'd you do?\n\nThese came straight out of Boson ExSim-Max, and every question explains why the wrong answers are wrong.\n\nExSim-Max is 25% off in Boson's Cert Before Christmas sale through Dec 11: \nhttps://ntck.co/bosonexsim\n\n#ad Thanks to Boson for sponsoring!",
+      "author": "NetworkChuck",
+      "transcript": "Three CCNA questions and most people miss at least one. Number one, which command turns on SSH on a Cisco router? If you said transport input SSH, nope. That just tells the lines to allow SSH. It's crypto key generate RSA. The second you make those keys, SSH turns on. Number two, which one's fastest? E3, T3, T1, or E1? E sounds bigger, right? No, T3 wins. About 45 megabits. E3 is about 34. Question number three. BPDU guard. Catches somebody plugging a switch into a port that they shouldn't. What happens to that port? Shutdown? Close. It's error disabled. Error disabled. Error error error disabled. How'd you do? Those came straight out of Boson ExSim-Max. The practice exam that you want to take before your CCNA. And every question explains why the wrong answers are wrong, so you walk away learning something every time. And guess what? It's 25% off right now. It's Boson's Cert Before Christmas sale. Now through December 11th. Links below and thank you to Boson for sponsoring this short.",
+      "transcript_lang": "en"
+    }
+  ]
+}
