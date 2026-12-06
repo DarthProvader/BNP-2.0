@@ -1,0 +1,24 @@
+{
+  "source_type": "youtube",
+  "source_name": "Theo - t3.gg",
+  "source_slug": "theo-t3gg",
+  "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbRP3c757lWg9M-U7TyEkXA",
+  "tags": [
+    "dev",
+    "typescript",
+    "ai"
+  ],
+  "fetched_at": "2026-12-06T04:00:09.272960+00:00",
+  "items": [
+    {
+      "title": "Your prompts should feel delusional",
+      "url": "https://www.youtube.com/watch?v=DkNUoPbqdQ4",
+      "published": "2026-12-05T18:50:15+00:00",
+      "summary": "You have to start asking your agents to do things that feel impossible, because agents are getting that much better. Let's talk about it\n\nThank you Blacksmith for sponsoring! Check them out at: https://soydev.link/blacksmith\n\nSOURCES:\nhttps://x.com/poteto/status/2126754224843473374\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3  for the awesome edit 🙏\n\n#ai #programming #coding",
+      "author": "Theo - t3․gg",
+      "transcript": null,
+      "transcript_lang": null,
+      "transcript_attempts": 1
+    }
+  ]
+}

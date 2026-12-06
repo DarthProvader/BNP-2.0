@@ -1,0 +1,20 @@
+{
+  "source_type": "blogs",
+  "source_name": "Wired AI",
+  "source_slug": "wired-ai",
+  "feed_url": "https://www.wired.com/feed/tag/ai/latest/rss",
+  "tags": [
+    "news",
+    "culture"
+  ],
+  "fetched_at": "2026-12-06T04:00:33.525969+00:00",
+  "items": [
+    {
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "published": "2026-12-05T12:00:00+00:00",
+      "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+      "author": "Lily Hay Newman"
+    }
+  ]
+}

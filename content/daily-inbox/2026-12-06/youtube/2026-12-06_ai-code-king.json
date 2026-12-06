@@ -1,0 +1,23 @@
+{
+  "source_type": "youtube",
+  "source_name": "AI Code King",
+  "source_slug": "ai-code-king",
+  "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0m81bQuthaQZmFbXEY9QSw",
+  "tags": [
+    "ai-coding",
+    "tutorials"
+  ],
+  "fetched_at": "2026-12-06T04:00:15.883468+00:00",
+  "items": [
+    {
+      "title": "China's Best Model is here but It's Kinda Unusable?",
+      "url": "https://www.youtube.com/watch?v=PoYv1mZBE04",
+      "published": "2026-12-05T11:09:41+00:00",
+      "summary": "Join this channel to get access to perks:\nhttps://www.youtube.com/channel/@aicodeking/join\n\nIn this video, I'll review MiniMax M4, MiniMax's new 2.74 trillion parameter coding flagship, testing it inside OpenCode 2.2.7 on the $55 M Plan Explore tier across all six real-world apps in KingBench 4. First, I'll break down what MiniMax shipped under the hood — 66 billion active parameters per token, a 1 million token context window with MSA2 and MFlashKV, native multimodal vision, and pending open weights — along with the new M Plan pricing tiers, pay-as-you-go API rates, technical report fine print, and live Vals AI third-party benchmarks. Next, I'll walk through all six KingBench 4 apps — a Rust Game Boy, DS, and 3DS emulator, a zero-dependency Go Docker alternative, a Three.js 3D room designer, a WebHID QMK and VIA keyboard configurator, playable Pokemon Red in the browser, and a native Rust Fitbit desktop app — showing how M4 lands at #3 out of 21 models with 37.1 out of 60, beating Cla",
+      "author": "AICodeKing",
+      "transcript": null,
+      "transcript_lang": null,
+      "transcript_attempts": 1
+    }
+  ]
+}

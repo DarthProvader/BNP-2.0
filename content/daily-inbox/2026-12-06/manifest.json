@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-06",
+  "files": [
+    "youtube/2026-12-06_ai-code-king.json",
+    "youtube/2026-12-06_matt-wolfe.json",
+    "youtube/2026-12-06_networkchuck.json",
+    "youtube/2026-12-06_theo-t3gg.json",
+    "blogs/2026-12-06_openai-blog.json",
+    "blogs/2026-12-06_techcrunch-ai.json",
+    "blogs/2026-12-06_the-verge-ai.json",
+    "blogs/2026-12-06_wired-ai.json"
+  ],
+  "status": "ready_for_article",
+  "pipeline": {
+    "article_model": "grok-4.5-fast",
+    "comments": [
+      {
+        "step": "opus",
+        "model": "grok-4.5-fast",
+        "label": "Claude Opus"
+      },
+      {
+        "step": "gpt",
+        "model": "grok-4.5-fast",
+        "label": "ChatGPT"
+      },
+      {
+        "step": "grok",
+        "model": "grok-4.5-fast",
+        "label": "Grok 4.5"
+      }
+    ]
+  }
+}

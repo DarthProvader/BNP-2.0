@@ -1,0 +1,34 @@
+{
+  "source_type": "youtube",
+  "source_name": "NetworkChuck",
+  "source_slug": "networkchuck",
+  "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9x0AN7BWHpCDHSm9NiJFJQ",
+  "tags": [
+    "networking",
+    "ai",
+    "tutorials"
+  ],
+  "fetched_at": "2026-12-06T04:00:12.579652+00:00",
+  "items": [
+    {
+      "title": "Docker made a VM?? (Docker Sandboxes)",
+      "url": "https://www.youtube.com/watch?v=lOqIh3iZy6U",
+      "published": "2026-12-05T22:16:09+00:00",
+      "summary": "Try Docker Sandboxes for FREE: https://utm.io/uuMl8\n\nDocker, the company known for containers, made a virtual machine. Docker Sandboxes gives your AI agent its own microVM with one command, and it's free on Mac, Windows and Ubuntu. In this video I install it, spin up my first sandbox with Claude Code running inside, and dig into why Docker built a VM instead of a container: every sandbox gets its own kernel, its own file system and its own Docker engine, and it comes up in about one to three seconds instead of the thirty to sixty a normal VM takes. Then we go on a tour of the walls Docker built around your agent so it can run with approvals off: it only sees the one folder you share with it, it never holds your real logins (a proxy on your machine swaps a fake token for the real one), and every connection it makes to the internet has to pass an allow list you control. Then we treat a VM like a container, starting, stopping, removing and running sandboxes in the background, try other ag",
+      "author": "NetworkChuck",
+      "transcript": null,
+      "transcript_lang": null,
+      "transcript_attempts": 1
+    },
+    {
+      "title": "I Deepfaked Myself in 20 Minutes",
+      "url": "https://www.youtube.com/shorts/kCZQqDtu0J0",
+      "published": "2026-12-05T13:30:28+00:00",
+      "summary": "Wait... that’s not me.\n\nIt's a deepfake I made in about twenty minutes, and the usual tricks for spotting one don't work anymore.\n\nBitdefender RealCheck is a second pair of eyes: hand it a link or a video and it tells you how risky it is. Try it: \n\nhttps://bitdefend.me/RealCheckNC\n\n#ad Thanks to Bitdefender for sponsoring!",
+      "author": "NetworkChuck",
+      "transcript": null,
+      "transcript_lang": null,
+      "transcript_attempts": 1
+    }
+  ]
+}
