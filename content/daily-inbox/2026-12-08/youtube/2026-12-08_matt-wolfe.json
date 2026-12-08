@@ -1,0 +1,22 @@
+{
+  "source_type": "youtube",
+  "source_name": "Matt Wolfe",
+  "source_slug": "matt-wolfe",
+  "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChpleBmo18P08aKCIgti38g",
+  "tags": [
+    "ai-tools",
+    "news"
+  ],
+  "fetched_at": "2026-12-08T04:00:03.990515+00:00",
+  "items": [
+    {
+      "title": "Real Steel in Real Life!",
+      "url": "https://www.youtube.com/shorts/F3-3L9NtaeY",
+      "published": "2026-12-07T14:56:34+00:00",
+      "summary": "Sharing the latest news and advancements in AI\n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n❌ Twiter/X: https://x.com/mreflow\n🖼️ Instagram: https://instagram.com/mr.eflow\n🧵 Threads: https://www.threads.net/@mr.eflow\n🟦 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/\n👍 Facebook: https://www.facebook.com/mattrwolfe\n\n\nLet’s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence",
+      "author": "Matt Wolfe",
+      "transcript": "This might be the craziest thing you're going to see today. This robot is boxing a guy in a bear suit, and every punch is actually coming from this other dude on the balcony, who's you know just punching the air. This is a new system from Unitree called Embodied Avatar, and they say none of this is sped up. He's just wearing these sensor straps on his arms, legs and chest, and a pair of gloves, and they send every move straight to that robot, fingers included. Unitree says the delay is as low as 80 milliseconds, which is quicker than a blink. And here the dude does a full flip, and the robot does the exact same flip right next to him, basically like the movie Real Steel. Now the robot isn't thinking for itself, and Unitree says this is for collecting data. So theoretically every punch this guy throws is teaching the robot how to do it without him. And in the fine print of their own video it says to stay at least 6 ft away from it, but I guess nobody told the bear. So share this with a friend who loves robots and click that follow button to see the coolest tech every single day.",
+      "transcript_lang": "en"
+    }
+  ]
+}

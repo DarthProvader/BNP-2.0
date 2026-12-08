@@ -1,0 +1,58 @@
+{
+  "source_type": "youtube",
+  "source_name": "AI Advantage",
+  "source_slug": "ai-advantage",
+  "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHhYXsLBEVVnbvsq57n1MTQ",
+  "tags": [
+    "ai-tools",
+    "productivity"
+  ],
+  "fetched_at": "2026-12-08T04:00:10.768431+00:00",
+  "items": [
+    {
+      "title": "The Prompt for Anything You're Waiting On",
+      "url": "https://www.youtube.com/shorts/j_enzdnZFmw",
+      "published": "2026-12-07T13:54:17+00:00",
+      "summary": "Want to save time, get more leverage, and stop figuring this AI stuff out from scratch? I put the clearest map and support inside the AI Advantage Club: https://joinaiaclub.com/igor\n\nLet's Connect:\n📸 Instagram: https://www.instagram.com/igorpogany/",
+      "author": "The AI Advantage",
+      "transcript": "Finally, they did it. They rolled out ChatGPT Dots to all pro users, meaning $20 plans, in all regions. We'll be looking at some of the top use cases that I've discovered for myself or seen others do since this category become a thing in the consumer marketplace, tracking things that you should not be bothering with for you. So, for example, if you have like a refund case or insurance claim or something like that. In my case, I'm currently in the process of applying for a O 1 visa, my Dots chases this down for me and keeps me on track. So look, this example prompt talks about a refund case, but again, you could track anything down with it. And that's really my last recommendation: like anything bureaucratic, anything where you're kind of like waiting, or the ball is with somebody else, and you're kind of just sitting there wondering when they will reply, or when they will do a certain thing, or when a certain thing will appear, or something on a website will change. Well, now you have a Dot. You can let this thing watch 24/7.",
+      "transcript_lang": "en"
+    },
+    {
+      "title": "Only See the Emails That Matter",
+      "url": "https://www.youtube.com/shorts/KLfTe2lW9qg",
+      "published": "2026-12-07T13:51:23+00:00",
+      "summary": "Want to save time, get more leverage, and stop figuring this AI stuff out from scratch? I put the clearest map and support inside the AI Advantage Club: https://joinaiaclub.com/igor\n\nLet's Connect:\n📸 Instagram: https://www.instagram.com/igorpogany/",
+      "author": "The AI Advantage",
+      "transcript": "I think the top use case for all these personal agents is just a filter between you and all of the emails and messages and requests out there in the world for your attention and your time. It's like having a personal assistant that filters all of this stuff. And it's really good at that. Now, I want to manage your expectations right away and say that, hey, this is not going to be able to, you know, fully take over your inbox like a personal assistant. I mean, I guess it could depending on what emails you get, but hey, if there's high leverage decisions in there, you'll still have to make those decisions. But it can draft for you, it can organize for you, it can prioritize for you. That's my favorite piece. So here's what you would do and how it works. If you post in something like this, it's really simple. It says review my emails, prioritize client decisions near deadlines and blocked work. Right? Want to tweak this part if, you know, your work has a different structure. Bring the source, what matters and a concise draft in my tone. Never invent commitments or send without my approval. Run now then check hourly on weekdays. So this would be a task that only highlights super important emails. This is different from the typical daily brief, which honestly I didn't even want to put in here cuz that's like the number one thing people do. They set up like a brief that runs once a day. This is different. This actually goes in and looks once an hour into your inbox and highlights top priority emails and drafts",
+      "transcript_lang": "en"
+    },
+    {
+      "title": "ChatGPT Dots Is My Deal Radar",
+      "url": "https://www.youtube.com/shorts/8p5M9oNLMgo",
+      "published": "2026-12-07T13:47:00+00:00",
+      "summary": "Want to save time, get more leverage, and stop figuring this AI stuff out from scratch? I put the clearest map and support inside the AI Advantage Club: https://joinaiaclub.com/igor\n\nLet's Connect:\n📸 Instagram: https://www.instagram.com/igorpogany/",
+      "author": "The AI Advantage",
+      "transcript": "Finally, they did it. They rolled out ChatGPT Dots to all pro users, meaning $20 plans, in all regions. We'll be looking at some of the top use cases that I've discovered for myself or seen others do since this category become a thing in the consumer marketplace. This one is really interesting. I took great advantage of it during Black Friday because it's a radar. You can basically scan for certain things because this thing is on 24/7 and can kind of just go out there and scan and look regularly, every minute or every hour. And I actually used it to buy this iPhone Duo. They're sold out everywhere, if you don't know, and you can just set up a radar that scans for availability on different sites. Now, depending on where you live, in some regions it's so competitive that you'll need to buy the thing within like a minute or two, and then this might not be fast enough. But your dot can monitor things for you to see if, you know, an iPhone becomes available or some coupon becomes available. It's really good at bargain hunting. And again, we're doing the standard pattern of, \"Hey, I want you to do this type of thing,\" which in this case is: watch activity regularly, alert me with the thing and recommended next steps, and then a boundary of, \"Hey, do not redeem, transfer, or do anything without my approval.\" Side note, some shops started to close down to this type of behavior to personal agents looking at them. Like Amazon, for example, won't let you look at listings anymore. But yeah, across many others it does work, and it's kind of",
+      "transcript_lang": "en"
+    },
+    {
+      "title": "ChatGPT Dots Chases Your Goals for You",
+      "url": "https://www.youtube.com/shorts/W4_HCubyEQg",
+      "published": "2026-12-07T13:40:24+00:00",
+      "summary": "Want to save time, get more leverage, and stop figuring this AI stuff out from scratch? I put the clearest map and support inside the AI Advantage Club: https://joinaiaclub.com/igor\n\nLet's Connect:\n📸 Instagram: https://www.instagram.com/igorpogany/",
+      "author": "The AI Advantage",
+      "transcript": "These thoughts are really good at chasing down a goal you have. And the way you would do that, you could use a prompt like this and say, help me pursue my approved 28 day YouTube goal using fresh data. And then I would state my goal, reaching 500K subscribers. Each weekday show progress, flag comments needing replies, draft those replies, group repeated questions, blah blah blah blah blah, just different things that could help me with my goal. The pattern is state a goal and tell it to each weekday to show you the progress and then give you one action. Again, in the end I like to include some kind of boundary so it doesn't go overboard. It's just kind of a best practice that I would get used to whenever you set up new tasks for the dot. But think about what you wanted to do, when you wanted to do it, but then also what you don't want it to do. That's kind of the simplest recipe I can come up with for you here. And yeah, then it will go ahead and every day it will tell me how I'm progressing on this goal and I could wake up, just look at my dot. My goal is right there. It reminds me. Anyway, the pattern is a goal tracker and you can apply this to anything and you can have your goal, keep it in mind while you go through life and worry about other things whilst staying on track. I like this one.",
+      "transcript_lang": "en"
+    },
+    {
+      "title": "ChatGPT Dots Saved My Schedule",
+      "url": "https://www.youtube.com/shorts/qOgkx9YWOmQ",
+      "published": "2026-12-07T13:31:34+00:00",
+      "summary": "Want to save time, get more leverage, and stop figuring this AI stuff out from scratch? I put the clearest map and support inside the AI Advantage Club: https://joinaiaclub.com/igor\n\nLet's Connect:\n📸 Instagram: https://www.instagram.com/igorpogany/",
+      "author": "The AI Advantage",
+      "transcript": "Finally, they did it. They rolled out ChatGPT Dots to all pro users, meaning $20 plans, in all regions. We'll be looking at some of the top use cases that I've discovered for myself or seen others do since this category become a thing in the consumer marketplace. A calendar rescue prompt. And it's a combination of actually two prompts. It's like a calendar buffer thing where it puts in little buffers between longer or important meeting blocks, and then it also prepares you for those meetings. So again, I don't want you to exactly copy paste what I put in here, but if you adjust this to your own needs, it will work. So for me, it would be protect 45 minutes for video preparations before 3:00 p.m. And then I added this over time, and this is a good one. If that slot becomes busy, suggest the earliest replacement and explain the tradeoff. So if it can't do the exact thing that you wanted to do, you give it a fallback and you let it explain the tradeoff. It doesn't do this by default. I found this to be really useful over time. Additionally, 30 minutes before each meeting, gather emails, slack, CRM info, any public context that is available out there, and pull together context for that meeting so that if I pop into my dots 10 minutes before a meeting, I reliably know that all the context for that meeting is right there. And I like this little piece which says public context because then it will also go out there and search the internet. Sometimes depending on what you're doing, for me, if I go on podcasts or meet with public personalities, then actually pulling in public context is kind of neat because it's Google searching right before the meeting and briefing you inside of the dot, and you just know it's there every time. It's kind of a nice thing that you get used to quickly, and by now I rely upon this. And then there's this piece that says do not change events or contact anyone because sometimes it finds info that might want to do that, and this is just kind of the tweak that I had to add over time so that I know that this thing is not going to start moving things around.",
+      "transcript_lang": "en"
+    }
+  ]
+}
