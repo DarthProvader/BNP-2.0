@@ -1,0 +1,20 @@
+{
+  "source_type": "blogs",
+  "source_name": "MIT Technology Review AI",
+  "source_slug": "mit-tech-review",
+  "feed_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+  "tags": [
+    "research",
+    "analysis"
+  ],
+  "fetched_at": "2026-12-09T04:00:52.661696+00:00",
+  "items": [
+    {
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "published": "2026-12-08T16:00:00+00:00",
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models&#8230;",
+      "author": "Amit Katwala"
+    }
+  ]
+}

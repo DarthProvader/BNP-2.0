@@ -1,0 +1,125 @@
+{
+  "source_type": "blogs",
+  "source_name": "TechCrunch AI",
+  "source_slug": "techcrunch-ai",
+  "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+  "tags": [
+    "news",
+    "startups"
+  ],
+  "fetched_at": "2026-12-09T04:00:47.584827+00:00",
+  "items": [
+    {
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "published": "2026-12-08T22:54:44+00:00",
+      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+      "author": "Tim Fernholz, Kirsten Korosec"
+    },
+    {
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "published": "2026-12-08T22:06:51+00:00",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "author": "Julie Bort"
+    },
+    {
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "published": "2026-12-08T19:32:13+00:00",
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+      "author": "Russell Brandom"
+    },
+    {
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "published": "2026-12-08T19:08:46+00:00",
+      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+      "author": "Julie Bort"
+    },
+    {
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "published": "2026-12-08T18:45:07+00:00",
+      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "author": "Lucas Ropek"
+    },
+    {
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "published": "2026-12-08T17:04:02+00:00",
+      "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+      "author": "Sarah Perez"
+    },
+    {
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "published": "2026-12-08T17:00:00+00:00",
+      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+      "author": "Ivan Mehta"
+    },
+    {
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "published": "2026-12-08T16:00:38+00:00",
+      "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+      "author": "Russell Brandom"
+    },
+    {
+      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "published": "2026-12-08T16:00:00+00:00",
+      "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+      "author": "Ivan Mehta"
+    },
+    {
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "published": "2026-12-08T15:00:00+00:00",
+      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "author": "Sarah Perez"
+    },
+    {
+      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+      "published": "2026-12-08T15:00:00+00:00",
+      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "author": "Ivan Mehta"
+    },
+    {
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "published": "2026-12-08T14:47:40+00:00",
+      "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+      "author": "Russell Brandom"
+    },
+    {
+      "title": "Roblox brings its AI game-creation tool Build to the US",
+      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "published": "2026-12-08T14:41:08+00:00",
+      "summary": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.",
+      "author": "Aisha Malik"
+    },
+    {
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "published": "2026-12-08T14:01:22+00:00",
+      "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+      "author": "Amanda Silberling"
+    },
+    {
+      "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "published": "2026-12-08T13:00:00+00:00",
+      "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+      "author": "Aisha Malik"
+    },
+    {
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "published": "2026-12-08T10:00:00+00:00",
+      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+      "author": "Ram Iyer"
+    }
+  ]
+}

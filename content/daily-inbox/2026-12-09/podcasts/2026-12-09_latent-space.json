@@ -1,0 +1,20 @@
+{
+  "source_type": "podcasts",
+  "source_name": "Latent Space",
+  "source_slug": "latent-space",
+  "feed_url": "https://api.substack.com/feed/podcast/1084089.rss",
+  "tags": [
+    "ai-engineering",
+    "deep-dive"
+  ],
+  "fetched_at": "2026-12-09T04:00:40.937002+00:00",
+  "items": [
+    {
+      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "url": "https://latent.space/p/apify",
+      "published": "2026-12-08T15:00:00+00:00",
+      "summary": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
+      "author": "Latent.Space"
+    }
+  ]
+}

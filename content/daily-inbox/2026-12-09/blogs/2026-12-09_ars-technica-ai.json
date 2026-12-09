@@ -1,0 +1,20 @@
+{
+  "source_type": "blogs",
+  "source_name": "Ars Technica AI",
+  "source_slug": "ars-technica-ai",
+  "feed_url": "https://feeds.arstechnica.com/arstechnica/technology-lab",
+  "tags": [
+    "news",
+    "deep-dive"
+  ],
+  "fetched_at": "2026-12-09T04:00:50.939464+00:00",
+  "items": [
+    {
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "published": "2026-12-08T18:44:47+00:00",
+      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "author": "Dan Goodin"
+    }
+  ]
+}
