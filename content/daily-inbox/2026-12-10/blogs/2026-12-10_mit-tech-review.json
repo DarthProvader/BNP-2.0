@@ -1,0 +1,27 @@
+{
+  "source_type": "blogs",
+  "source_name": "MIT Technology Review AI",
+  "source_slug": "mit-tech-review",
+  "feed_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+  "tags": [
+    "research",
+    "analysis"
+  ],
+  "fetched_at": "2026-12-10T04:00:31.830967+00:00",
+  "items": [
+    {
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "published": "2026-12-09T13:54:05+00:00",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks&#8230;",
+      "author": "Amit Katwala"
+    },
+    {
+      "title": "Fraud prevention as a catalyst for growth",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "published": "2026-12-09T13:22:13+00:00",
+      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring&#8230;",
+      "author": "MIT Technology Review Insights"
+    }
+  ]
+}
