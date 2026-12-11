@@ -1,0 +1,55 @@
+{
+  "source_type": "blogs",
+  "source_name": "The Verge AI",
+  "source_slug": "the-verge-ai",
+  "feed_url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+  "tags": [
+    "news",
+    "consumer"
+  ],
+  "fetched_at": "2026-12-11T04:00:28.120761+00:00",
+  "items": [
+    {
+      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "published": "2026-12-10T20:59:56+00:00",
+      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected [&#8230;]",
+      "author": "Jay Peters"
+    },
+    {
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "published": "2026-12-10T20:28:16+00:00",
+      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had [&#8230;]",
+      "author": "Emma Roth"
+    },
+    {
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "published": "2026-12-10T18:29:32+00:00",
+      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new [&#8230;]",
+      "author": "Jay Peters"
+    },
+    {
+      "title": "Cryptography for normies",
+      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "published": "2026-12-10T16:37:01+00:00",
+      "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking [&#8230;]",
+      "author": "Yael Grauer"
+    },
+    {
+      "title": "Meet the man who designed Anthropic’s wild corporate structure",
+      "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+      "published": "2026-12-10T14:00:00+00:00",
+      "summary": "Today, I&#8217;m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic&#8217;s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the [&#8230;]",
+      "author": "Nilay Patel"
+    },
+    {
+      "title": "I wore Google’s trendy new AI glasses for a week",
+      "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "published": "2026-12-10T13:00:00+00:00",
+      "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top [&#8230;]",
+      "author": "Victoria Song"
+    }
+  ]
+}

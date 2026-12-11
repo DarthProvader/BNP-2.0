@@ -1,0 +1,55 @@
+{
+  "source_type": "blogs",
+  "source_name": "Wired AI",
+  "source_slug": "wired-ai",
+  "feed_url": "https://www.wired.com/feed/tag/ai/latest/rss",
+  "tags": [
+    "news",
+    "culture"
+  ],
+  "fetched_at": "2026-12-11T04:00:33.159460+00:00",
+  "items": [
+    {
+      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+      "published": "2026-12-10T23:00:13+00:00",
+      "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+      "author": "Louise Matsakis"
+    },
+    {
+      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+      "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+      "published": "2026-12-10T22:21:20+00:00",
+      "summary": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
+      "author": "Hugo Lowell"
+    },
+    {
+      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+      "published": "2026-12-10T19:31:32+00:00",
+      "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
+      "author": "Lauren Goode, Louise Matsakis"
+    },
+    {
+      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+      "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+      "published": "2026-12-10T17:38:50+00:00",
+      "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
+      "author": "Will Knight"
+    },
+    {
+      "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
+      "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
+      "published": "2026-12-10T13:00:00+00:00",
+      "summary": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
+      "author": "Reece Rogers"
+    },
+    {
+      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "published": "2026-12-10T07:00:00+00:00",
+      "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
+      "author": "Joel Khalili"
+    }
+  ]
+}
