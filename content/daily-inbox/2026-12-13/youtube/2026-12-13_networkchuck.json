@@ -1,0 +1,23 @@
+{
+  "source_type": "youtube",
+  "source_name": "NetworkChuck",
+  "source_slug": "networkchuck",
+  "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9x0AN7BWHpCDHSm9NiJFJQ",
+  "tags": [
+    "networking",
+    "ai",
+    "tutorials"
+  ],
+  "fetched_at": "2026-12-13T04:00:12.284511+00:00",
+  "items": [
+    {
+      "title": "Do You Know What AI Is Running in Your Company Right Now?",
+      "url": "https://www.youtube.com/shorts/c0Q4TW7bVcY",
+      "published": "2026-12-12T12:45:17+00:00",
+      "summary": "Bob works in marketing. He just connected Claude Code to the HR database. He's not a bad guy, he's just exploring, and whatever Bob can get into, his AI agents can too. \n\nSound familiar?\n\nDo you know what AI is running in your company, who owns it, and can you prove it's under control? \n\nVanta maps every AI agent across your stack, lets you decide what each one can touch, and turns it into proof for your auditors. \n\nGet $1,000 off when you demo Vanta: \nhttps://vanta.com/chuck\n\n#ad Thanks to Vanta for sponsoring!",
+      "author": "NetworkChuck",
+      "transcript": "Bob just connected Claude code to the HR database. Bob [music] works in marketing. Now, Bob's not a bad guy. He's just playing around, learning, exploring, probably trying out some new stuff he saw from some random YouTuber. [music] You know what? You've got a Bob, and whenever Bob can get into, his AI agents probably can, too. So be honest, can you answer these? What AI is running in your company? Who owns it? Can you prove it's under control? That's your job to know. Or it can be Vanta's. [music] Watch this. Vanta maps the AI agents across your whole stack. Oh, hey, Bob. Building your own agents? Same place. [music] And when a customer or an auditor says, prove it, you got a real-time feed of your AI agents [music] turned into proof on your trust center. And now for Bob, you decide what his agent can do and what data [music] and tools it can touch. Also, who gets to use it? HR database? Nice try, Bob. So Bob gets to keep his AI. That's important, but you get to drink your coffee in peace. Get $1,000 off at vanta.com/chuck. Cuz right now at some company without Vanta,",
+      "transcript_lang": "en"
+    }
+  ]
+}

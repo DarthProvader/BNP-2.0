@@ -1,0 +1,21 @@
+{
+  "source_type": "podcasts",
+  "source_name": "Fantastic Future",
+  "source_slug": "fantastic-future",
+  "feed_url": "https://feeds.simplecast.com/6Jw_LIsB",
+  "tags": [
+    "ai",
+    "czech",
+    "podcast"
+  ],
+  "fetched_at": "2026-12-13T04:00:22.535810+00:00",
+  "items": [
+    {
+      "title": "AI našla slabiny v šifrování internetu 🚨 Claude brzdí AI výzkum a Neuralink ovládá robotickou ruku",
+      "url": "https://podcasters.spotify.com/pod/show/fantasticfuture/episodes/AI-nala-slabiny-v-ifrovn-internetu--Claude-brzd-AI-vzkum-a-Neuralink-ovld-robotickou-ruku-e3u3dh9",
+      "published": "2026-12-12T12:18:22+00:00",
+      "summary": "Už ve středu se vidíme na Fantastic Future Summitu! 🚀 Lineup je kompletní, harmonogram najdete na webu i v naší nové mobilní aplikaci a na místě bude taky limitovaná edice našeho prvního merche. Na živý podcast se k nám přidá ještě Igor Staněk z Nvidie, kde se věnuje agentní AI. Do prodeje jsme uvolnili poslední místa v kategorii Futurist, takže jestli ještě váháte, teď je fakt poslední šance.V novém díle řešíme hlavně kryptografii. OpenAI a Anthropic s pomocí dosud nezveřejněných AI modelů odhalily slabiny v současném šifrování internetu a NSA tlačí na urychlený přechod k postkvantové kryptografii. Mezitím i v Česku čelí ministerstvo vnitra kyberútoku, který zasáhl řadu státních služeb.Bavíme se o zabezpečení našich dat, lokálních AI agentech, obvinění, že Claude sabotuje AI výzkum, a o tom, jak daleko jsme od momentu, kdy AI samostatně vytrénuje lepší AI.K tomu Neuralink, jehož pacienti už zvládnou samostatně ovládat robotickou ruku pomocí myšlenek, trochu konspiračního okénka a posl",
+      "author": "Petr Mara, Jaroslav Beck, Lubo Smid"
+    }
+  ]
+}
