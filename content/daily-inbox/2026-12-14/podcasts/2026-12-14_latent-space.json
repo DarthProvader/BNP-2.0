@@ -1,0 +1,20 @@
+{
+  "source_type": "podcasts",
+  "source_name": "Latent Space",
+  "source_slug": "latent-space",
+  "feed_url": "https://api.substack.com/feed/podcast/1084089.rss",
+  "tags": [
+    "ai-engineering",
+    "deep-dive"
+  ],
+  "fetched_at": "2026-12-14T04:00:20.254227+00:00",
+  "items": [
+    {
+      "title": "⚡ Silicon Valley Is Reward Hacking — Jessy Huang",
+      "url": "https://www.youtube.com/watch?v=c6005rsvdAg",
+      "published": "2026-12-13T21:14:15+00:00",
+      "summary": "Watch the full show on YouTube: https://www.youtube.com/watch?v=c6005rsvdAg",
+      "author": "Latent.Space"
+    }
+  ]
+}
