@@ -1,0 +1,31 @@
+{
+  "source_type": "youtube",
+  "source_name": "AI Advantage",
+  "source_slug": "ai-advantage",
+  "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHhYXsLBEVVnbvsq57n1MTQ",
+  "tags": [
+    "ai-tools",
+    "productivity"
+  ],
+  "fetched_at": "2026-12-16T04:00:10.281853+00:00",
+  "items": [
+    {
+      "title": "Plan Home Energy Upgrades with Claude Projects",
+      "url": "https://www.youtube.com/shorts/hlw6GxBxQeI",
+      "published": "2026-12-15T14:00:12+00:00",
+      "summary": "Want to save time, get more leverage, and stop figuring this AI stuff out from scratch? I put the clearest map and support inside the AI Advantage Club: https://joinaiaclub.com/igor\n\nLet's Connect:\n📸 Instagram: https://www.instagram.com/igorpogany/",
+      "author": "The AI Advantage",
+      "transcript": "I want you to look at what you can do with Claude now with this updated projects feature that has nothing to do with the projects before, okay? It's a brand new thing. You give it work and it splits it up by itself. So, let's do a home renovation and concretely, let's assume the electricity bills are very high and you're just looking to reduce costs. Now, you could have Claude help you with this and it's sort of a project, right? Like, what do I do in my house to reduce electricity cost? So, I'll just start with a fictional scenario. Help a household in Florida prioritize improvements to reduce energy use. Compare insulation, shading, appliances, lighting, and solar panels, really anything that comes to mind. Explain costs and the likely benefits and which details might depend on the home. First, it's the main check kind of thinking, hey, what can we do? How could we move this forward? And then it starts spinning things up. Now, let's fast forward again a little bit and here we have a bunch. We have a three-month home energy plan that it created. I mean, look at that. Contractors would charge for this and I bet you're going to be saving money if you show up with a plan like this to a contractor and say, hey, I need you to, you know, fill this one box. Can you do this thing?",
+      "transcript_lang": "en"
+    },
+    {
+      "title": "What's New in Claude Projects",
+      "url": "https://www.youtube.com/shorts/Ww7fPCr3VR8",
+      "published": "2026-12-15T13:47:19+00:00",
+      "summary": "Want to save time, get more leverage, and stop figuring this AI stuff out from scratch? I put the clearest map and support inside the AI Advantage Club: https://joinaiaclub.com/igor\n\nLet's Connect:\n📸 Instagram: https://www.instagram.com/igorpogany/",
+      "author": "The AI Advantage",
+      "transcript": "I want to talk about Projects. We've had our eyes on this for a while. The first kind of early release happened back in late September, but that was only to the highest level plans and not even all of them. And now finally they're starting to roll out to all other users. So we've checked on a bunch of accounts and some of them still don't have this. I have it here on my account and I think this is seriously next level. I mean, this is multi-agent orchestration in a consumer product. To put this into normal words, it's like having an office of AI workers with one boss, one chief of staff that you talk to. That has nothing to do with the mere folder that a project was before this. They completely changed the feature and it's interesting. I like it a lot.",
+      "transcript_lang": "en"
+    }
+  ]
+}

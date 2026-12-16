@@ -1,0 +1,32 @@
+{
+  "source_type": "youtube",
+  "source_name": "Matt Wolfe",
+  "source_slug": "matt-wolfe",
+  "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChpleBmo18P08aKCIgti38g",
+  "tags": [
+    "ai-tools",
+    "news"
+  ],
+  "fetched_at": "2026-12-16T04:00:03.641673+00:00",
+  "items": [
+    {
+      "title": "Rage Prompting My New Game",
+      "url": "https://www.youtube.com/watch?v=i21gDfPCJHI",
+      "published": "2026-12-15T22:31:36+00:00",
+      "summary": "I'm making a game - Help me decide what should go in it!",
+      "author": "Matt Wolfe",
+      "transcript": null,
+      "transcript_lang": null,
+      "transcript_attempts": 1
+    },
+    {
+      "title": "New AI model made for your PHONE (no WiFi needed!)",
+      "url": "https://www.youtube.com/shorts/arDChGn9LJI",
+      "published": "2026-12-15T15:20:02+00:00",
+      "summary": "Sharing the latest news and advancements in AI\n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n❌ Twiter/X: https://x.com/mreflow\n🖼️ Instagram: https://instagram.com/mr.eflow\n🧵 Threads: https://www.threads.net/@mr.eflow\n🟦 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/\n👍 Facebook: https://www.facebook.com/mattrwolfe\n\n\nLet’s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence",
+      "author": "Matt Wolfe",
+      "transcript": "This is Vision Si2 from the AI research team at Tether. It's a tiny AI model that can look at images, it can read documents. However, this is small enough to run on your phone with no internet. So this one is actually free to download. You can find it on Hugging Face and GitHub. And if you're using a Galaxy S26 Plus, it uses a little over a gig of memory. And on their own tests, it ties a model more than twice its size. They manage to get it this small by actually dropping languages that don't use our alphabet. [music] So if you're actually an app developer developing for mobile phones, this is a great little model to use inside of things like camera apps or even small robots.",
+      "transcript_lang": "en"
+    }
+  ]
+}
