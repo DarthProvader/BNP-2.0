@@ -1,0 +1,23 @@
+{
+  "source_type": "youtube",
+  "source_name": "AI Code King",
+  "source_slug": "ai-code-king",
+  "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0m81bQuthaQZmFbXEY9QSw",
+  "tags": [
+    "ai-coding",
+    "tutorials"
+  ],
+  "fetched_at": "2026-12-17T04:00:15.641685+00:00",
+  "items": [
+    {
+      "title": "Claude Code's Product Lead just open-sourced his Factory setup!",
+      "url": "https://www.youtube.com/watch?v=ZI-ptTg3tDE",
+      "published": "2026-12-16T09:49:43+00:00",
+      "summary": "Join this channel to get access to perks:\nhttps://www.youtube.com/channel/@aicodeking/join\n\nIn this video, I'll go through Addy Osmani's new X article, \"How I use Claude Code to build apps\", which he built around Shred The Halls, a Christmas snowboarding game he made with Claude Code. First, I'll show the coolest part: Claude gave itself a way to play the game, did 36 runs in about 10 seconds, and found that 2 of the 4 riders win by just holding the up arrow. Then I'll walk through all 10 tips: asking for the whole build, one coordinator running threads, a verify skill so Claude checks its own work, artifacts, subagents that argue, TLA+, cloud sessions, local sessions as an inbox, compaction and Claude-built mods like Blast Radius and Token Weather plus a nightly ski patrol. I'll finish with my verdict, including the caveats about newer features and token usage.\n\n0:00 Intro: Shred The Halls\n0:53 Claude plays its own game\n1:34 Tip 1: Be ambitious, ask for the whole build\n3:00 Tip 2: Tal",
+      "author": "AICodeKing",
+      "transcript": null,
+      "transcript_lang": null,
+      "transcript_attempts": 1
+    }
+  ]
+}
