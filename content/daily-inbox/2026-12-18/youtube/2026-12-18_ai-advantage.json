@@ -1,0 +1,33 @@
+{
+  "source_type": "youtube",
+  "source_name": "AI Advantage",
+  "source_slug": "ai-advantage",
+  "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHhYXsLBEVVnbvsq57n1MTQ",
+  "tags": [
+    "ai-tools",
+    "productivity"
+  ],
+  "fetched_at": "2026-12-18T04:00:10.390129+00:00",
+  "items": [
+    {
+      "title": "Roulette, PINs, and Poker Faces: Can GPT-6.3 Astra Really Do This?",
+      "url": "https://www.youtube.com/watch?v=_YSPnD88NQw",
+      "published": "2026-12-17T21:43:48+00:00",
+      "summary": "Join The AI Advantage Club\nhttps://joinaiaclub.com/igor\n\nI thought I’d seen what GPT-6.3 Astra was capable of. Turns out, I was just scratching the surface. And some of this is genuinely scary.\n\nWatch my first 10 GPT-6.3 Astra demos\nhttps://www.youtube.com/watch?v=ZOcJf_N0vuY\n\nOriginal creator demos on X\n\nRoulette prediction – @barkmeta\nhttps://x.com/barkmeta/status/2133191245069504770\n\nTracking a card shuffle – @barkmeta\nhttps://x.com/barkmeta/status/2132982125498708204\n\nTyping without a keyboard – @localghost\nhttps://x.com/localghost/status/2133295916090261980\n\nKeyboard sound analysis – @DoctorYev\nhttps://x.com/DoctorYev/status/2133297718214996200\nClarification: The creator confirmed this was an illustrative demonstration and that ChatGPT did not perform the actual audio analysis.\n\nPhone PIN guessing – @Intelligence_ai\nhttps://x.com/Intelligence_ai/status/2132995321836052915\n\nReconstructing shredded documents – @thijs\nhttps://x.com/thijs/status/2132926162313920640\n\nDiagnosing a car p",
+      "author": "The AI Advantage",
+      "transcript": null,
+      "transcript_lang": null,
+      "transcript_attempts": 1
+    },
+    {
+      "title": "Why GPT-6.3 Astra Feels Like GPT-7 (10 Real Demos)",
+      "url": "https://www.youtube.com/watch?v=ZOcJf_N0vuY",
+      "published": "2026-12-17T13:51:58+00:00",
+      "summary": "Join The AI Advantage Club\nhttps://joinaiaclub.com/igor\n\nI filmed 40 seconds of our studio on my laptop, asked ChatGPT to rebuild it in 3D, and got a model I could walk through. It even put the monitors in the right place.\n\nThat’s one of 10 things I’ll show you with GPT-6.3 Astra. Watch how it breaks down Messi’s goal, turns a Jimi Hendrix performance into a guitar lesson, and figures out what someone wrote without seeing the page. At the end, I try making a song using only sounds I record on the spot.\n\nTry GPT-6.3 Astra\nhttps://chatgpt.com/\n\nPlay Matt Shumer’s Aftershock\nhttps://www.spawn.co/@mattshumer/aftershock\n\nHow I edit my videos with Claude\nhttps://www.youtube.com/watch?v=fS-88gtHXIg\n\nOriginal creator demos\n\nMessi goal analysis — @TheMoustafa_\nhttps://x.com/TheMoustafa_/status/2131471102853722370\n\nZillow house tour — @venturetwins\nhttps://x.com/venturetwins/status/2131605814012154240\n\nApp launch trailer and prompt — @viticci\nhttps://x.com/viticci/status/2131481874816278683\n\nJim",
+      "author": "The AI Advantage",
+      "transcript": null,
+      "transcript_lang": null,
+      "transcript_attempts": 1
+    }
+  ]
+}

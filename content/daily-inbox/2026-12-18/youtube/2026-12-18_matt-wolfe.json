@@ -1,0 +1,22 @@
+{
+  "source_type": "youtube",
+  "source_name": "Matt Wolfe",
+  "source_slug": "matt-wolfe",
+  "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChpleBmo18P08aKCIgti38g",
+  "tags": [
+    "ai-tools",
+    "news"
+  ],
+  "fetched_at": "2026-12-18T04:00:03.864627+00:00",
+  "items": [
+    {
+      "title": "3 ChatGPT \"Skydive\" Tricks You Need to Try!",
+      "url": "https://www.youtube.com/shorts/gPHHwIfr_7Y",
+      "published": "2026-12-17T20:39:05+00:00",
+      "summary": "Sharing the latest news and advancements in AI\n\nDiscover More:\n🛠️ Explore AI Tools & News: https://futuretools.io/\n📰 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n❌ Twiter/X: https://x.com/mreflow\n🖼️ Instagram: https://instagram.com/mr.eflow\n🧵 Threads: https://www.threads.net/@mr.eflow\n🟦 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/\n👍 Facebook: https://www.facebook.com/mattrwolfe\n\nLet’s work together!\n- Brand, sponsorship & business inquiries: business@mattwolfe.com\n\n#AINews #AITools #ArtificialIntelligence",
+      "author": "Matt Wolfe",
+      "transcript": "OpenAI just released this thing called Skyvern. The model is getting a live video feed of your desktop. Watch what happens when I snap my fingers. I just snapped and it opened Chrome. So basically, I just made up a shortcut and told Skyvern what to do. Generate a 3D wolf for me in Blender. Take me to the window where I would add color and then sort of walk me through it. Now look at that. It circled the base color and it drew this little arrow over to it. And now I want to make that snout a different color. The muzzle and all four paws are sharing the same material. So it circles this little five here, and then when I click it, that gives the muzzle its own copy of the material. Now I can change the color and all four feet are going to stay that white. So I actually had it open up Slay the Spire too. As you make every move, put text on the screen explaining why you're making that move. So this little guy here, he's going to do four damage. Skyvern plays a card that gives me five block. And if you look at my health up here, 75 out of 75. It made it through that whole first fight without actually taking any damage.",
+      "transcript_lang": "en"
+    }
+  ]
+}
