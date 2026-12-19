@@ -1,0 +1,24 @@
+{
+  "source_type": "youtube",
+  "source_name": "Theo - t3.gg",
+  "source_slug": "theo-t3gg",
+  "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbRP3c757lWg9M-U7TyEkXA",
+  "tags": [
+    "dev",
+    "typescript",
+    "ai"
+  ],
+  "fetched_at": "2026-12-19T04:00:08.162452+00:00",
+  "items": [
+    {
+      "title": "/swarm is amazing (kinda)",
+      "url": "https://www.youtube.com/watch?v=XR8DKGE-fMM",
+      "published": "2026-12-19T00:23:06+00:00",
+      "summary": "Swarms are a hot topic right now, but when should you actually be using them? Let's talk about it\n\nThank you Depot for sponsoring! Check them out at: https://soydev.link/depot\n\nWant to sponsor a video? Learn more here: https://soydev.link/sponsor-me\n\nCheck out my Twitch, Twitter, Discord more at https://t3.gg\n\nS/O @Ph4seon3 for the awesome edit 🙏\n\n#ai #skills #programming #coding",
+      "author": "Theo - t3․gg",
+      "transcript": null,
+      "transcript_lang": null,
+      "transcript_attempts": 1
+    }
+  ]
+}

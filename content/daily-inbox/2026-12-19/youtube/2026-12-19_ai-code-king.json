@@ -1,0 +1,23 @@
+{
+  "source_type": "youtube",
+  "source_name": "AI Code King",
+  "source_slug": "ai-code-king",
+  "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0m81bQuthaQZmFbXEY9QSw",
+  "tags": [
+    "ai-coding",
+    "tutorials"
+  ],
+  "fetched_at": "2026-12-19T04:00:14.785793+00:00",
+  "items": [
+    {
+      "title": "Mistral 5 Flash & Nano are the new Open-weights king? (Fully Tested)",
+      "url": "https://www.youtube.com/watch?v=5dOI_U5iAwo",
+      "published": "2026-12-18T06:15:35+00:00",
+      "summary": "Join this channel to get access to perks:\nhttps://www.youtube.com/channel/@aicodeking/join\n\nIn this video, I'll show you what the filenames in Mistral's magnet links tell us about Flash and Nano and explain how their mixture of experts works. I'll use both hosted previews in Vibe CLI to build offline Pomodoro timers. Then I'll show you what the $14.99 monthly Vibe Pro plan covered for me and how testing used $4.51, about 1.5% of my $300 monthly allowance. With reasoning set to Max, I'll test both models on all six KingBench 4 tasks, from an emulator and a container runtime to a 3D room designer, a QMK keyboard configurator, Pokémon Red and a Fitbit desktop app. I'll compare their scores with five open-weight models on the 60-point leaderboard and tell you when I'd pay for Pro.\n\n--\nKey Takeaways:\n\n🧠 The filenames suggest Flash has 422B parameters with 24B active per token, while Nano has 95B with 7B active.\n💾 I estimate the MXFP4 weights alone would take about 224 GB for Flash and 50 GB",
+      "author": "AICodeKing",
+      "transcript": null,
+      "transcript_lang": null,
+      "transcript_attempts": 1
+    }
+  ]
+}

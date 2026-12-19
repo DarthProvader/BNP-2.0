@@ -1,0 +1,27 @@
+{
+  "source_type": "blogs",
+  "source_name": "Ars Technica AI",
+  "source_slug": "ars-technica-ai",
+  "feed_url": "https://feeds.arstechnica.com/arstechnica/technology-lab",
+  "tags": [
+    "news",
+    "deep-dive"
+  ],
+  "fetched_at": "2026-12-19T04:00:30.015499+00:00",
+  "items": [
+    {
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "published": "2026-12-18T21:55:08+00:00",
+      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "author": "Scharon Harding"
+    },
+    {
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "published": "2026-12-18T16:23:52+00:00",
+      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+      "author": "Dan Goodin"
+    }
+  ]
+}

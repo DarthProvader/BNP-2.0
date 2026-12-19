@@ -1,0 +1,23 @@
+{
+  "source_type": "youtube",
+  "source_name": "AI Advantage",
+  "source_slug": "ai-advantage",
+  "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHhYXsLBEVVnbvsq57n1MTQ",
+  "tags": [
+    "ai-tools",
+    "productivity"
+  ],
+  "fetched_at": "2026-12-19T04:00:09.768565+00:00",
+  "items": [
+    {
+      "title": "ChatGPT Skydive Forever Changed the Way We Use Computers (7 Real Examples)",
+      "url": "https://www.youtube.com/watch?v=bjnMrVTIGYc",
+      "published": "2026-12-18T17:51:00+00:00",
+      "summary": "Join The AI Advantage Club\nhttps://joinaiaclub.com/igor\n\nChatGPT Skydive lets you control your computer in real time using just your voice. It's surprisingly fast, but how useful is it when you already have a mouse and keyboard right in front of you?\n\nI spent some time testing it and exploring seven different use cases to see where it actually makes sense and what it could mean for the future of how we use computers.\n\nTry ChatGPT Skydive\nhttps://openai.com/index/meet-skydive/\n\nDownload ChatGPT for Mac\nhttps://chatgpt.com/download/\n\nPocketdive (Third-party project, untested by me)\nhttps://github.com/Samraaj/Pocketdive\n\nFreefall\nhttps://github.com/walidboulanouar/freefall\n\nMy GPT-6.3 Astra Videos\n\nHow Far Can You Take GPT-6.3 Astra?\nhttps://www.youtube.com/watch?v=ZOcJf_N0vuY\n\n8 AI Tricks That Feel Illegal\nhttps://www.youtube.com/watch?v=_YSPnD88NQw\n\nChapters:\n00:00 Introducing ChatGPT Skydive\n04:53 Managing My Calendar and Slack\n06:50 Following Tutorials Hands-Free\n07:15 Controlling You",
+      "author": "The AI Advantage",
+      "transcript": null,
+      "transcript_lang": null,
+      "transcript_attempts": 1
+    }
+  ]
+}

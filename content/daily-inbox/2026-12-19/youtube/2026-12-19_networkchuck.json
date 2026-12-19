@@ -1,0 +1,24 @@
+{
+  "source_type": "youtube",
+  "source_name": "NetworkChuck",
+  "source_slug": "networkchuck",
+  "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9x0AN7BWHpCDHSm9NiJFJQ",
+  "tags": [
+    "networking",
+    "ai",
+    "tutorials"
+  ],
+  "fetched_at": "2026-12-19T04:00:11.397751+00:00",
+  "items": [
+    {
+      "title": "Give all your photos to AI……",
+      "url": "https://www.youtube.com/shorts/kTzxI8d_vQ0",
+      "published": "2026-12-18T15:00:35+00:00",
+      "summary": "local AI, that is.",
+      "author": "NetworkChuck",
+      "transcript": null,
+      "transcript_lang": null,
+      "transcript_attempts": 1
+    }
+  ]
+}

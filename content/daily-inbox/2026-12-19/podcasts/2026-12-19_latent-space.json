@@ -1,0 +1,20 @@
+{
+  "source_type": "podcasts",
+  "source_name": "Latent Space",
+  "source_slug": "latent-space",
+  "feed_url": "https://api.substack.com/feed/podcast/1084089.rss",
+  "tags": [
+    "ai-engineering",
+    "deep-dive"
+  ],
+  "fetched_at": "2026-12-19T04:00:20.238066+00:00",
+  "items": [
+    {
+      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "url": "https://latent.space/p/atlassian",
+      "published": "2026-12-18T14:00:00+00:00",
+      "summary": "Watch the annotated episode on YouTube:    📺 https://youtu.be/5AC_gIAjrtg    When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue. A decade later at $7B ARR, the core problem remains unchanged: how do you give teams the context to collaborate on their most important work? (this time, with agents!)        In this episode   \nInside Eduardo Sonnino and David Hoang’s Story Factory and the pixel-perfect Loom replica (16:05)\nBringing an agent to a meeting vs. sending it in your place\nHow Jira connects specs and team decisions to Claude Code, Codex and Cursor\nHow Teamwork Graph picks the context for one Jira issue and Rovo makes it searchable across apps\nWhat DX learned from 340,000+ engineers across 500+ organizations\nAI’s share of merged code hit 70% in October. How much of it stuck around?\nHow to get your best AI engineers out of the “wizard tower” and into the town square\nDex Horthy’s No AI Slop Manifesto and which changes can s",
+      "author": "Latent.Space"
+    }
+  ]
+}
