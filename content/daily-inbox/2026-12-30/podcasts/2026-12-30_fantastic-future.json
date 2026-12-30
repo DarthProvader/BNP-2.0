@@ -1,0 +1,21 @@
+{
+  "source_type": "podcasts",
+  "source_name": "Fantastic Future",
+  "source_slug": "fantastic-future",
+  "feed_url": "https://feeds.simplecast.com/6Jw_LIsB",
+  "tags": [
+    "ai",
+    "czech",
+    "podcast"
+  ],
+  "fetched_at": "2026-12-30T15:03:53.888541+00:00",
+  "items": [
+    {
+      "title": "AI opouští obrazovky a vstupuje do reálného světa",
+      "url": "https://podcasters.spotify.com/pod/show/fantasticfuture/episodes/AI-opout-obrazovky-a-vstupuje-do-relnho-svta-e3rjb88",
+      "published": "2026-12-26T08:00:00+00:00",
+      "summary": "Tentokrát trochu jinak. Místo klasického natáčení ve studiu jsme se všichni potkali na jednom pódiu a 52. díl Fantastic Future natočili živě před 1 200 z vás ve Foru Karlín.Pár dní před Summitem představilo OpenAI nový model GPT-6.3 Astra a den před akcí k němu přidalo Skydive, které radikálně mění způsob, jakým pracujeme s počítačem. Bavíme se o tom, kam se posouvá vývoj softwaru a her pomocí AI, co to celé znamená pro Apple a jestli za pár let vůbec budeme potřebovat myš, klávesnici nebo operační systém v podobě, v jaké ho známe dnes.Na pódiu se k nám přidal také Igor Staněk z Nvidie, se kterým jsme probrali lokální AI, agentní systémy, trénování robotů a to, jak se umělá inteligence postupně přesouvá z našich obrazovek do fyzického světa. Kdy se roboti stanou běžnou součástí našich domácností a jak na tuhle budoucnost připravit další generaci?Na závěr jsme dali prostor vašim otázkám. Je SaaS mrtvý? Jak přesvědčit majitele firmy, aby začal používat AI? A jaký startup dnes vlastně dáv",
+      "author": "Petr Mara, Jaroslav Beck, Lubo Smid"
+    }
+  ]
+}

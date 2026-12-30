@@ -1,0 +1,50 @@
+{
+  "source_type": "youtube",
+  "source_name": "NetworkChuck",
+  "source_slug": "networkchuck",
+  "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9x0AN7BWHpCDHSm9NiJFJQ",
+  "tags": [
+    "networking",
+    "ai",
+    "tutorials"
+  ],
+  "fetched_at": "2026-12-30T15:03:37.989843+00:00",
+  "items": [
+    {
+      "title": "how to actually land a job",
+      "url": "https://www.youtube.com/shorts/Uq7dsKzw2zE",
+      "published": "2026-12-23T21:15:19+00:00",
+      "summary": "Learn how to actually land a job: https://ntck-ac.co/WTJS",
+      "author": "NetworkChuck",
+      "transcript": "You just got this. Your CCNA or another IT certification, and you're applying for jobs and nothing's [music] happening. Your inbox looks like this. Ghost town. I want to help you with that. This is the CEO of NetworkChuck, Anthony Gerone. He's hired over 200 people, and he says almost none of the people that he interviews understands what a job actually is. Do you know what a job actually is? Because to a company, a job is a bet. They're going to set aside a salary and they're going to bet on this person to solve a problem they have. And they're picking that one person out of hundreds. For example, when Anthony posted a remote job on LinkedIn, 100 people applied within 30 minutes. So here's [music] the thing. Your certification, your CCNA gets you into the pile, but getting picked out of that pile is a whole different skill. It's that skill that Anthony is teaching in a new course we have [music] on NetworkChuck Academy called Win the Job Search. It's a four-week live program starting January 4th, 2027. Every weekday, you get a lesson and you actually do the work. Also, three live streams a week with real people. By the end of this, you'll have a resume aimed at the job you want, a cover letter, and a LinkedIn profile that actually works. It's going to have proof of what you can actually do and a tracker full of real applications. This is the course I wish I had when I first started my job search. And right now with AI, it's even more difficult [music] to really stand out. Learn the skills. I got the link right here. Link below somewhere. Registration closes January 11th. You did the studying, you got your CCNA. Now get the job.",
+      "transcript_lang": "en"
+    },
+    {
+      "title": "hacking + Christmas",
+      "url": "https://www.youtube.com/shorts/42oRA9ubKZs",
+      "published": "2026-12-22T23:50:35+00:00",
+      "summary": "It's not too late to join the Advent of Cyber → hacking + Christmas\n\nIt's free. You have no excuses: tryhackme.com/aocday1\n\n#ad",
+      "author": "NetworkChuck",
+      "transcript": "Someone logged into my computer last night, and we got to find out who did it. Well, it's not my computer. It's Ms. Skittles'. This is TryHackMe's Advent of Cyber. It's a hacking game. You log into TryHackMe and solve the cyber mystery in your browser. Every day in December, a new challenge unlocks for free. Here in our first task on day one, we can see a suspicious holiday offer has [music] emptied Whoville. It looks like the whole town got a phishing email telling them they've won a fully paid [music] December off, leaving Ms. Skitty home alone, or so she thought. Now, she managed to regain access to her sock. Overnight, she detected that someone accessed this workstation. It could be someone from the town that didn't fall for the scam, or it could be a bad actor, someone trying to ruin Christmas, and we can't let that happen. And this is where it gets really fun because we can open up our Alfresco computer. Oh, it's logging in for us. Let's poke the snowman. Oh, he's the Easter egg snowman. Let's see who logged in. We know that everyone disappeared overnight, yet there was some activity that happened. What are you doing, little one? And remember, it's beginner friendly. It's free. There are $200,000 worth of prizes up for [music] grabs. And I know you're going to be hooked after this first challenge, so get your coffee ready. Click that link in the description.",
+      "transcript_lang": "en"
+    },
+    {
+      "title": "Google can see your photos.....",
+      "url": "https://www.youtube.com/shorts/mnYWmnK8_Q8",
+      "published": "2026-12-21T15:00:18+00:00",
+      "summary": "Google can see your photos......do something about it: https://youtu.be/Z9q4S0Phq_Q",
+      "author": "NetworkChuck",
+      "transcript": "Hey, Google can see all of your photos. Every photo you upload is scanned, not end-to-end encrypted, and they might lock up your stuff. I'm not kidding. This actually happens. A father in San Francisco actually lost every Google account he had. Still doesn't have it back because he accidentally uploaded a medical photo of his son. They flagged him, took him down. This happens on the regular, but there is a way to take them [music] back, to get away from Google Photos. You can actually host your own Google Photos. All you need is a spare laptop and an external hard drive. And actually, I think it's better than Google Photos. It's an open source tool called Immich. No, not image, Immich. And it has everything you love about Google Photos plus more, and it's yours on your own stuff. It's also using local AI, which is pretty sick. What are you waiting for? Go try it. I got a video right around here. I'll see you there.",
+      "transcript_lang": "en"
+    },
+    {
+      "title": "obey the 3-2-1 method",
+      "url": "https://www.youtube.com/shorts/Qh8CQsbSRro",
+      "published": "2026-12-20T15:00:56+00:00",
+      "summary": "The 3-2-1 backup method.",
+      "author": "NetworkChuck",
+      "transcript": "Hey, if your family photos are backed up to something like this, an external hard drive, just one of them, stop it. Also, iCloud and Google Photos doesn't count. It's worse. Get copyright. Here's what you need to do to protect your family photos and videos and all those precious memories. [music] It's called a 3-2-1 backup. What does that mean? You need three total copies of all your family [music] memories, and they need to be on two different types of media. Could be an external hard drive and a NAS, a NAS [music] and internal storage. And then one needs to be offsite. This could be an external hard drive at a friend's house, a NAS at your parents, or even cloud backup. Now, this might sound like a lot, and [music] a good place to start is my video right here on an open source Google Photos called Immich. So not image, Immich. It's actually better than Google Photos because it's yours and it has amazing features. You should try it. I know [music] backing up your family photos, it's on your list somewhere. Bump it up. Disasters don't wait for you. I'll see you in the video.",
+      "transcript_lang": "en"
+    }
+  ]
+}

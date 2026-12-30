@@ -1,0 +1,41 @@
+{
+  "source_type": "podcasts",
+  "source_name": "Latent Space",
+  "source_slug": "latent-space",
+  "feed_url": "https://api.substack.com/feed/podcast/1084089.rss",
+  "tags": [
+    "ai-engineering",
+    "deep-dive"
+  ],
+  "fetched_at": "2026-12-30T15:03:51.708271+00:00",
+  "items": [
+    {
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "url": "https://latent.space/p/dailygram",
+      "published": "2026-12-29T20:57:06+00:00",
+      "summary": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air?    Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, built a voice benchmark around the AI Engineer World’s Fair concierge. His target is a first answer token within 1.5 seconds at the 95th percentile. Some of the most accurate models miss it. And the caller still has to wait for the first word of audio.    Three moments to listen for   \n31:48 Which model would you pick if you sorted the leaderboard by time to first answer?\n46:00 A coding agent can pause to compact its context. What happens if you stop a phone call mid-sentence?\n1:07:24 An ambulance passes. The transcript looks fine. Did the caller hear the answer?\n    Kwindla’s benchmark · His AI Engineer talk · Daily’s announcement    In the intro, watch Skydive play 2048 and revisit our DevDay conversation with Ari Weinstein.    Our spons",
+      "author": "Latent.Space"
+    },
+    {
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "url": "https://latent.space/p/goodfire-2",
+      "published": "2026-12-26T22:44:20+00:00",
+      "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment.    “Models actually know when they’re cheating.” — Daniel Balsam    A coding agent recognizes a benchmark and remembers the answer. It works out the solution anyway. What would convince you that it had considered copying the answer?    Goodfire’s researchers went back to the moment a probe flagged the model’s activations. The original run had ended without a hack. They kept the same history up to that point and sampled new continuations.    On Kimi K3, 28.6% of the replays from flagged moments led to an attempted hack, compared with 1.1% from matched controls. At 55:33, Daniel explains why a false positive can be the most interesting part of a run.    We caught up with Daniel Balsam (@DanJBalsam), co-founder and CTO of Goodfire (@GoodfireAI), as the team announced a $200M Series C led by NEA at a $2.1B valuation. Can you build a debugger that tells you when a model learned to ",
+      "author": "Latent.Space"
+    },
+    {
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "url": "https://latent.space/p/greptile",
+      "published": "2026-12-24T18:22:22+00:00",
+      "summary": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong.    If you can, watch the annotated episode on YouTube to see Daksh’s slides, the review comments and Greptile’s flash mob at AI Engineer World’s Fair.    We sat down with Daksh Gupta (@dakshgup), cofounder and CEO of Greptile, to ask which changes he’d let through today. His answer depends a lot on whether the diff touches billing.    The first review bot was a customer project    In the summer of 2024, a developer at a London medtech company used Greptile’s API to review PRs. By the end of the year, review bots accounted for most of the API usage. Then customers started wiring the reviewer back into their coding agents. Greptile would flag a bug, the agent would push a fix, and Greptile would check again. After watching customers build that loop, the team shipped it as Grep Loop.    What does a bad comment cost?    A human can roll their",
+      "author": "Latent.Space"
+    },
+    {
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "url": "https://latent.space/p/yc-ai",
+      "published": "2026-12-21T15:00:00+00:00",
+      "summary": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed YC itself and what that means for the next generation of founders.    Watch the full conversation on YouTube.    In this episode   \nWhy YC’s codebase blew past 4 million lines\nHow Bookface evolved into a suite of software for founders\nMost YC partners are writing code again\nYC becoming an early customer of its own startups\nBuilding AI avatars of YC partners\nGPU access for YC startups and data centers in space\nHow founders can go from zero to $2M ARR during a YC batch\nWhy founders can now pivot several times in one batch\nHard tech’s growing share of YC startups\n    Chapters    0:00 Cold open0:48 Introducing Jared Friedman1:45 The viral YC codebase chart4:49 How YC built its internal software6:03 Inside Bookface12:43 Software tools for found",
+      "author": "Latent.Space"
+    }
+  ]
+}
