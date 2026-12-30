@@ -1,15 +1,17 @@
 # Daily pipeline prompts
 
-These are the prompts for the active daily pipeline, run as local OpenCode CLI
-agents by `scripts/run_opencode_daily.py`. Every writing step uses
-`opencode-go/deepseek-v4.1-flash` (DeepSeek V4.1 Flash through the OpenCode Go
-subscription) with the `high` reasoning variant.
+These are the prompts for the active daily pipeline, run as local Claude Code
+CLI agents by `scripts/run_claude_daily.py`. The writing steps use
+`claude-sonnet-5-6` (Claude Sonnet 5.6 through the Claude subscription) with
+`high` effort; the Claude Opus comment is written by `claude-opus-5-6`.
 
-The comment prompts deliberately keep their public Claude Opus, ChatGPT, and
-Grok personas. The underlying model is DeepSeek, but the published discussion
+The ChatGPT and Grok comment prompts deliberately keep their public personas.
+The underlying model is Claude Sonnet, but the published discussion
 continues to appear as distinct model voices.
 
-The previous Codex runner (`gpt-5.6-terra`) remains available as
+The previous OpenCode runner (`opencode-go/deepseek-v4.1-flash`) remains
+available as `scripts/run_opencode_daily.py`; it stopped in December 2026 when
+the OpenCode Go subscription ended. The Codex runner (`gpt-5.6-terra`) remains available as
 `scripts/run_codex_daily.py`; it stopped on 2026-09-28 when the Codex usage
 limit ran out. The local Cursor SDK runner remains available as
 `scripts/run_cursor_daily.py`, and the older cloud Cursor Automations are kept
@@ -38,15 +40,13 @@ so pushing each step separately filled the plan's Deployment Storage.
 
 | Step | Prompt | Runtime model | Published voice/output |
 | --- | --- | --- | --- |
-| `article` | `01-article.md` | `deepseek-v4.1-flash` | CS+EN article, Claude Sonnet editorial voice |
-| `opus` | `02-comment-opus.md` | `deepseek-v4.1-flash` | `aiComments` → Claude Opus persona |
-| `gpt` | `03-comment-gpt.md` | `deepseek-v4.1-flash` | `aiComments` → ChatGPT persona |
-| `grok` | `04-comment-grok.md` | `deepseek-v4.1-flash` | `aiComments` → Grok 4.5 persona |
-| `social` | `05-social.md` | `deepseek-v4.1-flash` | `content/social-drafts/{date}/drafts.md` |
+| `article` | `01-article.md` | `claude-sonnet-5-6` | CS+EN article, Claude Sonnet editorial voice |
+| `opus` | `02-comment-opus.md` | `claude-opus-5-6` | `aiComments` → Claude Opus |
+| `gpt` | `03-comment-gpt.md` | `claude-sonnet-5-6` | `aiComments` → ChatGPT persona |
+| `grok` | `04-comment-grok.md` | `claude-sonnet-5-6` | `aiComments` → Grok 4.5 persona |
+| `social` | `05-social.md` | `claude-sonnet-5-6` | `content/social-drafts/{date}/drafts.md` |
 
-Model selection lives in `scripts/opencode_pipeline/agent_runner.py`; the
-`bnp-writer` agent and its permissions live in
-`scripts/opencode_pipeline/opencode.json`.
+Model selection and permissions live in `scripts/claude_pipeline/agent_runner.py`.
 
 ## Prompt conventions
 
@@ -54,7 +54,19 @@ Model selection lives in `scripts/opencode_pipeline/agent_runner.py`; the
 - Every prompt has an idempotent Guard section.
 - Prompts forbid git. Committing and pushing is the orchestrator's job.
 
-## OpenCode setup
+## Claude Code setup
+
+Install Claude Code CLI on Windows and sign in once with `claude auth login`.
+The login expires after a while; renew it the same way.
+
+The runner ignores user and project settings (`--restricted`), loads no MCP
+servers and gives the session only the Read, Edit, Write, Glob and Grep tools.
+Writes are allowed only below `content/`, and `scripts/` (including `.env`) and
+`.git/` are unreadable. `CLAUDE_CODE_OAUTH_TOKEN` and `ANTHROPIC_*` credentials
+from `scripts/.env` are not passed on, so they cannot override the login. Set
+`BNP_CLAUDE_BIN` to use another executable.
+
+## OpenCode setup (fallback)
 
 Install OpenCode CLI in WSL and sign in to OpenCode Go once:
 
@@ -80,15 +92,16 @@ pip install -r scripts/requirements.txt
 
 ```bash
 # Full pipeline for today
-python scripts/run_opencode_daily.py
+python scripts/run_claude_daily.py
 
 # Re-run selected comments for a date without publishing
-python scripts/run_opencode_daily.py --date 2026-07-29 --skip-collect --skip-social --steps opus,gpt,grok
+python scripts/run_claude_daily.py --date 2026-07-29 --skip-collect --skip-social --steps opus,gpt,grok
 
 # Collectors only
-python scripts/run_opencode_daily.py --collect-only
+python scripts/run_claude_daily.py --collect-only
 
 # Preserved fallbacks
+python scripts/run_opencode_daily.py
 python scripts/run_codex_daily.py
 python scripts/run_cursor_daily.py
 ```
@@ -98,8 +111,8 @@ logged, the pipeline continues, and the process exits non-zero.
 
 ## Windows / WSL deployment
 
-The scheduled task and Python collectors run on Windows. The OpenCode agent
-runner invokes `/home/pavel/.opencode/bin/opencode` through `wsl.exe`, and
+The scheduled task, Python collectors and Claude Code run on Windows. The
+fallback OpenCode runner invokes `/home/pavel/.opencode/bin/opencode` through `wsl.exe`, and
 OpenCode edits the same checkout through `/mnt/c`.
 
 For a different server layout, set one or more of:
