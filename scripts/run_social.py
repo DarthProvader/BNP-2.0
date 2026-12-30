@@ -24,6 +24,8 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = SCRIPTS_DIR.parent
 sys.path.insert(0, str(SCRIPTS_DIR))
 
+import yaml
+
 from utils import setup_logging
 
 logger = logging.getLogger("social")
@@ -35,6 +37,16 @@ SOCIAL_DRAFTS_DIR = PROJECT_ROOT / "content" / "social-drafts"
 # (HTTP 402 credits depleted) a pipeline kvůli tomu nemá hlásit failed,
 # dokud LinkedIn normálně publikuje.
 CRITICAL_PLATFORMS = {"linkedin"}
+
+
+def load_config() -> dict:
+    return yaml.safe_load((SCRIPTS_DIR / "config.yaml").read_text(encoding="utf-8")) or {}
+
+
+def platform_enabled(name: str) -> bool:
+    """social.platforms.<name>.enabled in config.yaml; a missing switch means on."""
+    platforms = (load_config().get("social") or {}).get("platforms") or {}
+    return bool((platforms.get(name) or {}).get("enabled", True))
 
 
 def drafts_path_for(target_date: str) -> Path:
@@ -115,6 +127,13 @@ def run(
     if dry_run:
         logger.info("--dry-run: drafty v %s, žádné posting", drafts_path.relative_to(PROJECT_ROOT))
         return 0
+
+    if not skip_twitter and not platform_enabled("twitter"):
+        logger.info("X je vypnuté v config.yaml, nepublikuje se")
+        skip_twitter = True
+    if not skip_linkedin and not platform_enabled("linkedin"):
+        logger.info("LinkedIn je vypnutý v config.yaml, nepublikuje se")
+        skip_linkedin = True
 
     results: dict[str, str | None] = {}
     if not skip_twitter:

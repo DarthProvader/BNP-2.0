@@ -12,7 +12,7 @@ social:
   enabled: true
   platforms:
     twitter:
-      enabled: true
+      enabled: false   # off since 2026-12-30: no X API credits (HTTP 402)
       account: "@martin_kovac404"  # TODO: dedicated BNP account až půjde založit
     linkedin:
       enabled: true

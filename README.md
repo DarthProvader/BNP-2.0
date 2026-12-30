@@ -47,7 +47,7 @@ The project has two separate parts: a **Python pipeline** (runs locally / in CI,
 │                    ▼                                                    │
 │  3. PUBLISHING                                                         │
 │     ├── one git push a day → site rebuilds                            │
-│     └── social autopilot   → X + LinkedIn                             │
+│     └── social autopilot   → LinkedIn (X off in config.yaml)          │
 │                                                                        │
 └────────────────────────────────────────────────────────────────────────┘
                      │
