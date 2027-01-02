@@ -1,0 +1,20 @@
+{
+  "source_type": "podcasts",
+  "source_name": "Lex Fridman Podcast",
+  "source_slug": "lex-fridman",
+  "feed_url": "https://lexfridman.com/feed/podcast/",
+  "tags": [
+    "interview",
+    "ai-research"
+  ],
+  "fetched_at": "2027-01-02T01:11:03.556671+00:00",
+  "items": [
+    {
+      "title": "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy",
+      "url": "https://lexfridman.com/bruce-schneier/?utm_source=rss&utm_medium=rss&utm_campaign=bruce-schneier",
+      "published": "2026-12-31T22:31:18+00:00",
+      "summary": "Bruce Schneier is a legendary cryptographer and security expert, and author of many books, including A Hacker’s Mind and his classic book, Applied Cryptography. For more than 30 years, he has been studying how systems get broken and how to make them more secure.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep508-sc\nSee below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.\nTranscript:\nhttps://lexfridman.com/bruce-schneier-transcript\nCONTACT LEX:\nFeedback – give feedback to Lex: https://lexfridman.com/survey\nAMA – submit questions, videos or call-in: https://lexfridman.com/ama\nHiring – join our team: https://lexfridman.com/hiring\nOther – other ways to get in touch: https://lexfridman.com/contact\nEPISODE LINKS:\nBruce’s Website: https://www.schneier.com\nSPONSORS:\nTo support this podcast, check out our sponsors & get discounts:\nGiveDirectly: Direct donations to people living in extreme poverty.\nGo to https://givedire",
+      "author": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source_type": "podcasts",
+  "source_name": "Latent Space",
+  "source_slug": "latent-space",
+  "feed_url": "https://api.substack.com/feed/podcast/1084089.rss",
+  "tags": [
+    "ai-engineering",
+    "deep-dive"
+  ],
+  "fetched_at": "2027-01-02T01:11:06.516366+00:00",
+  "items": [
+    {
+      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "url": "https://latent.space/p/2026-recap",
+      "published": "2026-12-31T20:37:40+00:00",
+      "summary": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets.    Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck?    Gergely Orosz (@GergelyOrosz) turns the tables on me. Could I do it again with a job title, a conference and a $40K domain?    Watch the full episode or jump to the 2026 recap.    Show notes · Creating luck    00:00 Our 2026 finale01:47 Thanks to our sponsor GiveDirectly. Juliano and the $116 he set aside for his father’s tombstone02:51 The full Pragmatic Engineer interview03:05 The Coding Career Handbook, The Tech Resume Inside Out and a rubber duck03:33 Learn in Public and the React TypeScript Cheatsheets04:15 How to Create Luck05:03 Four kinds of luck, from blind to magnetic06:44 My React Suspense write-up and Pick Up What They Put Down    How a job gets a name    We planned a demo night for 15–20 people. Two hundred signed up. What would they put on their résumés?    07:54 Betting $40K o",
+      "author": "Latent.Space"
+    },
+    {
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_ai_agents_are_transforming_healthcare_dhruv_parthasarathy_commure",
+      "published": "2026-12-30T21:38:12+00:00",
+      "summary": "Commure’s AI agents now write and send 70% of insurance appeals. And when an agent calls an insurance company, the voice on the other end might be another AI agent. We sat down with Dhruv Parthasarathy, Commure’s cofounder and CTO, to talk about how that plays out in one of the messiest parts of American healthcare.    Almost ten years ago, Dhruv helped start Athelas. The team built an FDA-cleared device that lets patients check their blood counts at home. Then they offered to help doctors bill for it. That’s when they realized how hard it was for doctors to get paid for just about anything they did. Athelas merged with Commure in October 2023. Today, they’re building a single platform that uses AI to help run a practice, from the first phone call to the final insurance payment.    A few things caught us off guard. An insurer can agree in writing to pay a doctor $20, pay $15, and leave it up to the doctor to notice the missing $5. Even at well-run practices, insurers reject 15 to 20% o",
+      "author": "Latent.Space"
+    }
+  ]
+}
